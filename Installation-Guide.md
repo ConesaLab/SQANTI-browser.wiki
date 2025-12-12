@@ -1,5 +1,3 @@
-# Installation Guide
-
 ## Prerequisites
 
 ### Required Software
