@@ -15,7 +15,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/SQANTI-browser.git
+git clone https://github.com/conesalab/SQANTI-browser.git
 cd SQANTI-browser
 
 # Install UCSC tools
