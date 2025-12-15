@@ -43,7 +43,7 @@ python sqanti3_to_UCSC.py ... --sort-by dist_to_CAGE_peak
 
 ## Understanding the Limitation
 
-The bigBed format **requires** files to be sorted by genomic position (chromosome, then start coordinate). This means:
+**⚠️WARNING:** The bigBed format **requires** files to be sorted by genomic position (chromosome, then start coordinate). This means:
 
 ✅ **Within the same start position**: Isoforms are sorted by your chosen metric
 
