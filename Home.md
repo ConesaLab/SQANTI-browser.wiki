@@ -4,14 +4,14 @@ Welcome to the SQANTI-browser documentation! This tool converts SQANTI3 transcri
 
 ## Quick Links
 
-- 📦 [Installation Guide](Installation.md)
-- 🚀 [Usage Examples](Usage-Examples.md)
-- 🔍 [Filtering in UCSC](Filtering-in-UCSC.md)
-- 🔎 [Trix Search Syntax](Trix-Search.md)
-- 📊 [Isoform Ordering](Isoform-Ordering.md)
-- 💻 [Command Line Reference](Command-Line-Reference.md)
-- 📁 [Output File Formats](Output-Files.md)
-- 🔧 [Troubleshooting](Troubleshooting.md)
+- 📦 [Installation Guide](Installation)
+- 🚀 [Usage Examples](Usage-Examples)
+- 🔍 [Filtering in UCSC](Filtering-in-UCSC)
+- 🔎 [Trix Search Syntax](Trix-Search)
+- 📊 [Isoform Ordering](Isoform-Ordering)
+- 💻 [Command Line Reference](Command-Line-Reference)
+- 📁 [Output File Formats](Output-Files)
+- 🔧 [Troubleshooting](Troubleshooting)
 
 ## Features
 
