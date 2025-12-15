@@ -25,14 +25,15 @@
 3. Verify all referenced files exist at the specified URLs
 4. Use raw URLs for GitHub (`https://raw.githubusercontent.com/...`)
 
-### Tracks Not Showing Colors
+### Tracks Not Showing Changes
 
-**Problem:** All transcripts appear in the same color
+**Problem:** Hub not updating after requesting changes
 
 **Solutions:**
 1. Regenerate the hub (the issue was fixed in recent versions)
 2. Clear your UCSC browser cache
 3. Ensure track is in "full" or "pack" mode (not "dense")
+4. Insert 'udcTimeout=5&' just after the "hgTracks" portion of the URL so that it reads http://genome.ucsc.edu/cgi-bin/hgTracks?udcTimeout=5& (with the remainder of the URL following the ampersand)
 
 ### Filters Not Working
 
@@ -42,6 +43,7 @@
 1. Right-click on the track → Configure (not just the main filter page)
 2. Regenerate the hub with the latest version
 3. Check that the bigBed file was created successfully
+4. Insert 'udcTimeout=5&' just after the "hgTracks" portion of the URL so that it reads http://genome.ucsc.edu/cgi-bin/hgTracks?udcTimeout=5& (with the remainder of the URL following the ampersand)
 
 ### Trix Search Returns No Results
 
@@ -52,6 +54,7 @@
 2. Check that `trackDb.txt` includes the `searchTrix` directive
 3. Use the correct search syntax (e.g., `structural_category_novel_in_catalog`)
 4. Refresh the hub in UCSC (remove and re-add)
+4. Insert 'udcTimeout=5&' just after the "hgTracks" portion of the URL so that it reads http://genome.ucsc.edu/cgi-bin/hgTracks?udcTimeout=5& (with the remainder of the URL following the ampersand)
 
 ### bedToBigBed Fails
 
