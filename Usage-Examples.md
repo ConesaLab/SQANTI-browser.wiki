@@ -10,7 +10,7 @@ python sqanti3_to_UCSC.py \
     --genome hg38
 ```
 
-# Upload to UCSC
+## Upload to UCSC
 
 1. Upload the output directory to a web server (e.g., GitHub)
 2. Go to [UCSC Genome Browser](https://genome.ucsc.edu/) → My Data → Track Hubs → Connected Hubs
