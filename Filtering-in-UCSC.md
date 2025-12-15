@@ -48,6 +48,10 @@ Set minimum and maximum values using sliders:
 | dist_to_CAGE_peak | Distance to CAGE peak | -10,000 - 10,000 |
 | dist_to_polyA_site | Distance to polyA site | -10,000 - 10,000 |
 
+## Density visualization
+
+Select density visualization to summarize the tracks based on prevalence of regions. Useful to help understand prevalence of exons or diversity of Transcription Start Sites (TSS) and Transcription Termination Sites (TTS)
+.
 ## How to Apply Filters
 
 1. **Right-click** on the track in the genome browser
