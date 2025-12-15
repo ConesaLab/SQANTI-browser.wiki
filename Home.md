@@ -46,7 +46,7 @@ Welcome to the SQANTI-browser documentation! This tool converts SQANTI3 transcri
 
 ## Support
 
-- [GitHub Issues](../../issues) - Report bugs or request features
-- [SQANTI3 Documentation](https://github.com/ConesaLab/SQANTI3) - SQANTI3 reference
+- [GitHub Issues](../../../issues) - Report bugs or request features
+- [SQANTI3 Documentation](https://github.com/ConesaLab/SQANTI3/wiki) - SQANTI3 reference
 - [UCSC Track Hub Documentation](https://genome.ucsc.edu/goldenPath/help/hgTrackHubHelp.html) - UCSC reference
 
