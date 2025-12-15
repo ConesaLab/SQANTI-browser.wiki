@@ -53,9 +53,9 @@ Set minimum and maximum values using sliders:
 1. **Right-click** on the track in the genome browser
 2. Select **"Configure"** or **"Filter"**
 3. You'll see:
-   - **Dropdown menus** for categorical filters
-   - **Text boxes** for gene/transcript search
    - **Sliders** for numeric ranges
+   - **Text boxes** for gene/transcript search
+   - **Dropdown menus** for categorical filters
 4. Set your desired filters
 5. Click **"Submit"** to apply
 
