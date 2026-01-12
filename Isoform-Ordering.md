@@ -1,72 +1,100 @@
 
-Control how isoforms are ordered in the UCSC Genome Browser visualization.
+## Directory Structure
 
-## Sorting Strategy
-
-The sorting strategy has three levels:
-
-1. **Primary: Genomic position** (chromosome and start position)
-   - *Required by bigBed format - cannot be changed*
-
-2. **Secondary: Reference transcript** (`associated_transcript`)
-   - Groups isoforms mapping to the same reference together
-
-3. **Tertiary: Your chosen metric** (default: `none` - no sort)
-   - Sorts isoforms within each group
-
-## Available Sorting Options
-
-| Option | Description | Order |
-|--------|-------------|-------|
-| `none` (default) | No sorting | - |
-| `iso_exp` | Isoform expression | Highest first |
-| `length` | Transcript length | Longest first |
-| `FL` | Full-length reads | Highest first |
-| `diff_to_TSS` | Distance to reference TSS | Closest first |
-| `diff_to_TTS` | Distance to reference TTS | Closest first |
-| `diff_to_gene_TSS` | Distance to gene TSS | Closest first |
-| `diff_to_gene_TTS` | Distance to gene TTS | Closest first |
-| `dist_to_CAGE_peak` | Distance to CAGE peak | Closest first |
-| `dist_to_polyA_site` | Distance to polyA site | Closest first |
-
-## Usage
-
-```bash
-# Sort by expression
-python sqanti3_to_UCSC.py ... --sort-by iso_exp
-
-# Sort by transcript length
-python sqanti3_to_UCSC.py ... --sort-by length
-
-# Sort by distance to CAGE peak
-python sqanti3_to_UCSC.py ... --sort-by dist_to_CAGE_peak
+```
+output_directory/
+├── hub.txt                              # Main hub configuration
+├── genomes.txt                          # Genome assembly mapping
+├── README.md                            # Hub documentation
+└── {genome}/                            # Genome-specific directory
+    ├── trackDb.txt                      # Track configuration
+    ├── groups.txt                       # Track groups
+    ├── trix.ix                          # Trix search index
+    ├── trix.ixx                         # Trix search index
+    ├── {genome}_sqanti3.bb              # Main bigBed with all transcripts
+    ├── {genome}_sqanti3_full-splice_match.bb      # Category-specific bigBed
+    ├── {genome}_sqanti3_incomplete-splice_match.bb
+    ├── {genome}_sqanti3_novel_in_catalog.bb
+    ├── {genome}_sqanti3_novel_not_in_catalog.bb
+    ├── {genome}_sqanti3_genic.bb
+    ├── {genome}_sqanti3_antisense.bb
+    ├── {genome}_sqanti3_fusion.bb
+    ├── {genome}_sqanti3_intergenic.bb
+    ├── {genome}_sqanti3_genic_intron.bb
+    ├── {genome}_sqanti3_track.html      # Main track documentation
+    ├── {genome}_sqanti3_*.html          # Category track documentation
+    └── {genome}_star_sj.bb              # STAR junctions (optional)
 ```
 
-## Understanding the Limitation
+## File Descriptions
 
-**⚠️WARNING:** The bigBed format **requires** files to be sorted by genomic position (chromosome, then start coordinate). This means:
+### Hub Configuration Files
 
-✅ **Within the same start position**: Isoforms are sorted by your chosen metric
+| File | Description |
+|------|-------------|
+| `hub.txt` | Main hub entry point - contains hub name, email, and references |
+| `genomes.txt` | Maps genome assembly to trackDb location |
+| `{genome}/trackDb.txt` | Defines all tracks, filters, and display settings |
+| `{genome}/groups.txt` | Defines track groups for organization |
 
-✅ **Same reference transcript at same position**: Grouped together and sorted by metric
+### BigBed Files (in genome subdirectory)
 
-❌ **Different start positions**: Cannot be globally reordered
+| File | Description |
+|------|-------------|
+| `{genome}_sqanti3.bb` | All transcripts colored by structural category |
+| `{genome}_sqanti3_{category}.bb` | Transcripts of a single category |
+| `{genome}_star_sj.bb` | STAR splice junctions (if `--star-sj` used) |
 
-### Example
+### Trix Index Files (in genome subdirectory)
 
-For gene X with isoforms at positions 1000 and 1050:
+| File | Description |
+|------|-------------|
+| `trix.ix` | Main search index |
+| `trix.ixx` | Secondary index for efficient lookups |
 
-1. Isoforms at position 1000 appear first (sorted by expression within that group)
-2. Isoforms at position 1050 appear next (sorted by expression within that group)
-3. The highest-expressed isoform overall might not appear first if it starts at position 1050
+### Documentation Files
 
-This is a fundamental requirement of the UCSC Genome Browser's bigBed format.
+| File | Description |
+|------|-------------|
+| `README.md` | Hub usage instructions |
+| `{genome}/{genome}_sqanti3_track.html` | Filter documentation for main track |
+| `{genome}/{genome}_sqanti3_{category}.html` | Filter documentation for category tracks |
 
-## Handling NA Values
+### HTML Reports (with --tables)
 
-If the specified column contains NA values:
+| File | Description |
+|------|-------------|
+| `{category}_isoforms.html` | Interactive table with all columns, filters, and export |
 
-1. A warning is printed to the console
-2. NA values are sorted last within each group
-3. If all values are NA or the sort fails, the tool falls back to `none` (no sorting)
+## BigBed Format
+
+The bigBed files use BED12+N format where N is the number of extra columns from the classification file.
+
+### Standard BED12 Columns
+
+| Column | Description |
+|--------|-------------|
+| chrom | Chromosome |
+| chromStart | Start position |
+| chromEnd | End position |
+| name | Isoform ID |
+| score | Score (0-1000) |
+| strand | + or - |
+| thickStart | CDS start |
+| thickEnd | CDS end |
+| itemRgb | Color (RGB) |
+| blockCount | Number of exons |
+| blockSizes | Exon sizes |
+| chromStarts | Exon starts |
+
+### Extra Columns
+
+All columns from the classification file are included, such as:
+- `structural_category`
+- `associated_gene`
+- `associated_transcript`
+- `coding`
+- `iso_exp`
+- `FL`
+- And many more...
 
