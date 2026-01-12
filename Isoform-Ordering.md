@@ -11,14 +11,14 @@ The sorting strategy has three levels:
 2. **Secondary: Reference transcript** (`associated_transcript`)
    - Groups isoforms mapping to the same reference together
 
-3. **Tertiary: Your chosen metric** (default: `iso_exp`)
+3. **Tertiary: Your chosen metric** (default: `none` - no sort)
    - Sorts isoforms within each group
 
 ## Available Sorting Options
 
 | Option | Description | Order |
 |--------|-------------|-------|
-| `none` (default) | No sorting | No sorting |
+| `none` (default) | No sorting | - |
 | `iso_exp` | Isoform expression | Highest first |
 | `length` | Transcript length | Longest first |
 | `FL` | Full-length reads | Highest first |
@@ -32,7 +32,7 @@ The sorting strategy has three levels:
 ## Usage
 
 ```bash
-# Sort by expression (default)
+# Sort by expression
 python sqanti3_to_UCSC.py ... --sort-by iso_exp
 
 # Sort by transcript length
@@ -68,6 +68,5 @@ If the specified column contains NA values:
 
 1. A warning is printed to the console
 2. NA values are sorted last within each group
-3. If all values are NA, the tool falls back to `iso_exp`
-4. If `iso_exp` is also all NA, arbitrary ordering is used
+3. If all values are NA or the sort fails, the tool falls back to `none` (no sorting)
 
