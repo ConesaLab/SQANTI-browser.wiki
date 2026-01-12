@@ -34,16 +34,14 @@ This creates a `table_reports/` subdirectory with filterable HTML tables for eac
 
 ## GitHub Integration (Recommended)
 
-For direct use with UCSC Genome Browser, generate GitHub raw URLs:
+For direct use with UCSC Genome Browser, you can host the output on GitHub.
 
-```bash
-python sqanti3_to_UCSC.py \
-    --gtf your_corrected.gtf \
-    --classification your_classification.txt \
-    --output my_hub \
-    --genome hg38 \
-    --github-repo yourusername/your-repository
-```
+1. Create a new GitHub repository.
+2. Upload the entire output directory to the repository.
+3. Get the **Raw URL** of the `hub.txt` file (click "Raw" on the file page).
+4. Use this Raw URL in the UCSC Genome Browser "Track Hubs" page.
+
+You do not need to specify any GitHub parameters in the command line, as the hub structure now uses relative paths for portability.
 
 ## Custom Chromosome Sizes
 
