@@ -18,7 +18,8 @@ The sorting strategy has three levels:
 
 | Option | Description | Order |
 |--------|-------------|-------|
-| `iso_exp` (default) | Isoform expression | Highest first |
+| `none` (default) | No sorting | No sorting |
+| `iso_exp` | Isoform expression | Highest first |
 | `length` | Transcript length | Longest first |
 | `FL` | Full-length reads | Highest first |
 | `diff_to_TSS` | Distance to reference TSS | Closest first |
