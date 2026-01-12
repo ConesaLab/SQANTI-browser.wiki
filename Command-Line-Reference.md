@@ -1,4 +1,3 @@
-
 ## sqanti3_to_UCSC.py
 
 Main conversion tool for creating UCSC track hubs.
@@ -18,11 +17,9 @@ Main conversion tool for creating UCSC track hubs.
 |----------|---------|-------------|
 | `--chrom-sizes` | - | Path to chromosome sizes file |
 | `--twobit` | - | Path to genome .2bit file (alternative to chrom-sizes) |
-| `--github-repo` | - | GitHub repository (format: `username/repository`) for raw URLs |
-| `--github-branch` | `main` | GitHub branch |
 | `--star-sj` | - | Path to STAR `SJ.out.tab` for splice junctions track |
 | `--tables` | False | Generate interactive HTML tables for each category |
-| `--sort-by` | `iso_exp` | Sort isoforms by metric (see below) |
+| `--sort-by` | `none` | Sort isoforms by metric (see below) |
 | `--no-category-tracks` | False | Only generate the main track |
 | `--keep-temp` | False | Keep temporary files for debugging |
 | `--validate-only` | False | Validate inputs and exit |
@@ -32,6 +29,7 @@ Main conversion tool for creating UCSC track hubs.
 
 | Option | Description | Order |
 |--------|-------------|-------|
+| `none` (default) | No secondary sorting | No sorting |
 | `iso_exp` | Isoform expression | Highest first |
 | `length` | Transcript length | Longest first |
 | `FL` | Full-length reads | Highest first |
