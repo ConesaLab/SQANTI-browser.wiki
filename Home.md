@@ -27,8 +27,8 @@ Welcome to the SQANTI-browser documentation! This tool converts SQANTI3 transcri
 
 ## Getting Started
 
-1. **Install** the required tools: [Installation Guide](Installation.md)
-2. **Run** the converter: [Usage Examples](Usage-Examples.md)
+1. **Install** the required tools: [Installation Guide](Installation)
+2. **Run** the converter: [Usage Examples](Usage-Examples)
 3. **Upload** to UCSC and explore your data!
 
 ## Color Legend
