@@ -6,30 +6,24 @@ output_directory/
 ├── hub.txt                              # Main hub configuration
 ├── genomes.txt                          # Genome assembly mapping
 ├── README.md                            # Hub documentation
-├── {genome}_classification.txt          # Copy of classification file
-├── {genome}_sqanti3.bb                  # Main bigBed with all transcripts
-├── {genome}_sqanti3_full-splice_match.bb      # Category-specific bigBed
-├── {genome}_sqanti3_incomplete-splice_match.bb
-├── {genome}_sqanti3_novel_in_catalog.bb
-├── {genome}_sqanti3_novel_not_in_catalog.bb
-├── {genome}_sqanti3_genic.bb
-├── {genome}_sqanti3_antisense.bb
-├── {genome}_sqanti3_fusion.bb
-├── {genome}_sqanti3_intergenic.bb
-├── {genome}_sqanti3_genic_intron.bb
-├── {genome}_sqanti3_track.html          # Main track documentation
-├── {genome}_sqanti3_*.html              # Category track documentation
-├── {output}_{genome}_SQANTI3_Hub.html   # Hub description page
-├── {genome}/
-│   ├── trackDb.txt                      # Track configuration
-│   ├── groups.txt                       # Track groups
-│   ├── trix.ix                          # Trix search index
-│   └── trix.ixx                         # Trix search index
-└── table_reports/                       # (if --tables flag used)
-    ├── full-splice_match_isoforms.html
-    ├── incomplete-splice_match_isoforms.html
-    ├── novel_in_catalog_isoforms.html
-    └── ...                              # One HTML per category
+└── {genome}/                            # Genome-specific directory
+    ├── trackDb.txt                      # Track configuration
+    ├── groups.txt                       # Track groups
+    ├── trix.ix                          # Trix search index
+    ├── trix.ixx                         # Trix search index
+    ├── {genome}_sqanti3.bb              # Main bigBed with all transcripts
+    ├── {genome}_sqanti3_full-splice_match.bb      # Category-specific bigBed
+    ├── {genome}_sqanti3_incomplete-splice_match.bb
+    ├── {genome}_sqanti3_novel_in_catalog.bb
+    ├── {genome}_sqanti3_novel_not_in_catalog.bb
+    ├── {genome}_sqanti3_genic.bb
+    ├── {genome}_sqanti3_antisense.bb
+    ├── {genome}_sqanti3_fusion.bb
+    ├── {genome}_sqanti3_intergenic.bb
+    ├── {genome}_sqanti3_genic_intron.bb
+    ├── {genome}_sqanti3_track.html      # Main track documentation
+    ├── {genome}_sqanti3_*.html          # Category track documentation
+    └── {genome}_star_sj.bb              # STAR junctions (optional)
 ```
 
 ## File Descriptions
@@ -39,11 +33,11 @@ output_directory/
 | File | Description |
 |------|-------------|
 | `hub.txt` | Main hub entry point - contains hub name, email, and references |
-| `genomes.txt` | Maps genome assembly to trackDb location |
-| `trackDb.txt` | Defines all tracks, filters, and display settings |
-| `groups.txt` | Defines track groups for organization |
+| `genomes.txt` | Maps genome assembly to trackDb location (and defines custom genome if 2bit used) |
+| `{genome}/trackDb.txt` | Defines all tracks, filters, and display settings |
+| `{genome}/groups.txt` | Defines track groups for organization |
 
-### BigBed Files
+### BigBed Files (in genome subdirectory)
 
 | File | Description |
 |------|-------------|
@@ -51,7 +45,7 @@ output_directory/
 | `{genome}_sqanti3_{category}.bb` | Transcripts of a single category |
 | `{genome}_star_sj.bb` | STAR splice junctions (if `--star-sj` used) |
 
-### Trix Index Files
+### Trix Index Files (in genome subdirectory)
 
 | File | Description |
 |------|-------------|
@@ -63,9 +57,9 @@ output_directory/
 | File | Description |
 |------|-------------|
 | `README.md` | Hub usage instructions |
-| `{genome}_sqanti3_track.html` | Filter documentation for main track |
-| `{genome}_sqanti3_{category}.html` | Filter documentation for category tracks |
-| `{output}_{genome}_SQANTI3_Hub.html` | Hub description page |
+| `{genome}/{genome}_sqanti3_track.html` | Filter documentation for main track |
+| `{genome}/{genome}_sqanti3_{category}.html` | Filter documentation for category tracks |
+| `{genome}/{genome}_description.html` | Description page for user-defined genome (only if --twobit used) |
 
 ### HTML Reports (with --tables)
 
