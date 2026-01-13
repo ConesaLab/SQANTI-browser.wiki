@@ -17,7 +17,7 @@ Main conversion tool for creating UCSC track hubs.
 | Argument | Default | Description |
 |----------|---------|-------------|
 | `--chrom-sizes` | - | Path to chromosome sizes file |
-| `--twobit` | - | Path to genome .2bit file. Use this for custom genomes. See [Working with Custom Genomes](custom_genomes.md) |
+| `--twobit` | - | Path to genome .2bit file. Use this for custom genomes. See [Working with Custom Genomes](Custom-genomes) |
 | `--star-sj` | - | Path to STAR `SJ.out.tab` for splice junctions track |
 | `--tables` | False | Generate interactive HTML tables for each category |
 | `--sort-by` | `none` | Sort isoforms by metric (see below) |
