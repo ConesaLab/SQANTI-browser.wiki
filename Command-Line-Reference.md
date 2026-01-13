@@ -1,3 +1,4 @@
+
 ## sqanti3_to_UCSC.py
 
 Main conversion tool for creating UCSC track hubs.
@@ -9,14 +10,14 @@ Main conversion tool for creating UCSC track hubs.
 | `--gtf` | Path to SQANTI3 corrected GTF file |
 | `--classification` | Path to SQANTI3 classification file |
 | `--output` | Output directory for generated files |
-| `--genome` | Genome assembly name (e.g., hg38, mm10, dm6) |
+| `--genome` | Genome assembly name (e.g., hg38, mm10, dm6, or a custom name if using --twobit) |
 
 ### Optional Arguments
 
 | Argument | Default | Description |
 |----------|---------|-------------|
 | `--chrom-sizes` | - | Path to chromosome sizes file |
-| `--twobit` | - | Path to genome .2bit file (alternative to chrom-sizes) |
+| `--twobit` | - | Path to genome .2bit file. Use this for custom genomes. See [Working with Custom Genomes](custom_genomes.md) |
 | `--star-sj` | - | Path to STAR `SJ.out.tab` for splice junctions track |
 | `--tables` | False | Generate interactive HTML tables for each category |
 | `--sort-by` | `none` | Sort isoforms by metric (see below) |
