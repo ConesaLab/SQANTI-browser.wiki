@@ -6,6 +6,7 @@ Welcome to the SQANTI-browser documentation! This tool converts SQANTI3 transcri
 
 - 📦 [Installation Guide](Installation)
 - 🚀 [Usage Examples](Usage-Examples)
+- 👽 [Working with Custom Genomes](Custom-Genomes) (2bit files)
 - 🔍 [Filtering in UCSC](Filtering-in-UCSC)
 - 🔎 [Trix Search Syntax](Trix-Search)
 - 📊 [Isoform Ordering](Isoform-Ordering)
