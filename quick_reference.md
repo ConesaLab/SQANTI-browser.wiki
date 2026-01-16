@@ -56,9 +56,10 @@ https://raw.githubusercontent.com/username/repo/main/hub.txt
 
 ### Step 3: Load in UCSC
 1. Go to [genome.ucsc.edu](https://genome.ucsc.edu/)
-2. **My Data** → **Track Hubs** → **My Hubs**
+2. **My Data** → **Track Hubs**
 3. Paste your raw URL
 4. Click **Add Hub**
+5. Click on Genome name
 
 ---
 
