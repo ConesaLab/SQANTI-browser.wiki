@@ -28,7 +28,9 @@ output_directory/
     ├── {genome}_cage_peaks.bb           # CAGE peaks (optional)
     ├── {genome}_cage_peaks_track.html   # CAGE track documentation (optional)
     ├── {genome}_polya_peaks.bb          # PolyA peaks (optional)
-    └── {genome}_polya_peaks_track.html  # PolyA track documentation (optional)
+    ├── {genome}_polya_peaks_track.html  # PolyA track documentation (optional)
+    ├── {genome}_reference.bb            # Reference annotation (optional)
+    └── {genome}_reference_track.html    # Reference track documentation (optional)
 ```
 
 ## File Descriptions
@@ -51,6 +53,7 @@ output_directory/
 | `{genome}_star_sj.bb` | STAR splice junctions (if `--star-sj` used) |
 | `{genome}_cage_peaks.bb` | CAGE peaks for TSS validation (if `--CAGE_peak` used) |
 | `{genome}_polya_peaks.bb` | PolyA peaks for TTS validation (if `--polyA_peak` used) |
+| `{genome}_reference.bb` | Reference genome annotation (if `--refGTF` used) |
 
 ### Trix Index Files (in genome subdirectory)
 
@@ -69,6 +72,7 @@ output_directory/
 | `{genome}/{genome}_star_sj_track.html` | Documentation for STAR junctions track (if used) |
 | `{genome}/{genome}_cage_peaks_track.html` | Documentation for CAGE peaks track (if used) |
 | `{genome}/{genome}_polya_peaks_track.html` | Documentation for PolyA peaks track (if used) |
+| `{genome}/{genome}_reference_track.html` | Documentation for reference annotation track (if used) |
 | `{genome}/{genome}_description.html` | Description page for user-defined genome (only if --twobit used) |
 
 ### HTML Reports (with --tables)
