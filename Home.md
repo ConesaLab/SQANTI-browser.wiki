@@ -2,17 +2,20 @@
 
 Welcome to the SQANTI-browser documentation! This tool converts SQANTI3 transcriptome analysis outputs into UCSC Genome Browser track hubs.
 
-## Quick Links
+## Documentation
 
-- 📦 [Installation Guide](Installation)
-- 🚀 [Usage Examples](Usage-Examples)
-- 👽 [Working with Custom Genomes](Custom-Genomes) (2bit files)
-- 🔍 [Filtering in UCSC](Filtering-in-UCSC)
-- 🔎 [Trix Search Syntax](Trix-Search)
-- 📊 [Isoform Ordering](Isoform-Ordering)
-- 💻 [Command Line Reference](Command-Line-Reference)
-- 📁 [Output File Formats](Output-Files)
-- 🔧 [Troubleshooting](Troubleshooting)
+📖 **[See the Wiki](../../wiki)** for detailed documentation:
+
+- [Installation Guide](Installation)
+- [Usage Examples](Usage-Examples)
+- [Working with Custom Genomes](Custom-Genomes) (2bit files)
+- [SQANTI-reads Integration](SQANTI-reads-Integration) - Multi-sample experiments
+- [Filtering in UCSC](Filtering-in-UCSC)
+- [Trix Search Syntax](Trix-Search)
+- [Isoform Ordering](Isoform-Ordering)
+- [Command Line Reference](Command-Line-Reference)
+- [Output File Formats](Output-Files)
+- [Troubleshooting](Troubleshooting)
 
 ## Features
 
