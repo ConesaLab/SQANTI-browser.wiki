@@ -23,7 +23,12 @@ output_directory/
     ├── {genome}_sqanti3_genic_intron.bb
     ├── {genome}_sqanti3_track.html      # Main track documentation
     ├── {genome}_sqanti3_*.html          # Category track documentation
-    └── {genome}_star_sj.bb              # STAR junctions (optional)
+    ├── {genome}_star_sj.bb              # STAR junctions (optional)
+    ├── {genome}_star_sj_track.html      # STAR track documentation (optional)
+    ├── {genome}_cage_peaks.bb           # CAGE peaks (optional)
+    ├── {genome}_cage_peaks_track.html   # CAGE track documentation (optional)
+    ├── {genome}_polya_peaks.bb          # PolyA peaks (optional)
+    └── {genome}_polya_peaks_track.html  # PolyA track documentation (optional)
 ```
 
 ## File Descriptions
@@ -44,6 +49,8 @@ output_directory/
 | `{genome}_sqanti3.bb` | All transcripts colored by structural category |
 | `{genome}_sqanti3_{category}.bb` | Transcripts of a single category |
 | `{genome}_star_sj.bb` | STAR splice junctions (if `--star-sj` used) |
+| `{genome}_cage_peaks.bb` | CAGE peaks for TSS validation (if `--CAGE_peak` used) |
+| `{genome}_polya_peaks.bb` | PolyA peaks for TTS validation (if `--polyA_peak` used) |
 
 ### Trix Index Files (in genome subdirectory)
 
@@ -59,6 +66,9 @@ output_directory/
 | `README.md` | Hub usage instructions |
 | `{genome}/{genome}_sqanti3_track.html` | Filter documentation for main track |
 | `{genome}/{genome}_sqanti3_{category}.html` | Filter documentation for category tracks |
+| `{genome}/{genome}_star_sj_track.html` | Documentation for STAR junctions track (if used) |
+| `{genome}/{genome}_cage_peaks_track.html` | Documentation for CAGE peaks track (if used) |
+| `{genome}/{genome}_polya_peaks_track.html` | Documentation for PolyA peaks track (if used) |
 | `{genome}/{genome}_description.html` | Description page for user-defined genome (only if --twobit used) |
 
 ### HTML Reports (with --tables)
