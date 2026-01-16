@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/username/repo/main/hub.txt
 |---------|-----------|
 | Tools not found | `bash install_ucsc_tools.sh` |
 | Hub not loading | Use **raw** GitHub URL (raw.githubusercontent.com) |
-| Tracks not updating | Add `udcTimeout=1` to URL after `hgTracks?` |
+| Tracks not updating | Add `udcTimeout=5` to URL after `hgTracks?` |
 | Filters not working | Right-click track → **Configure** |
 | Search returns nothing | Use prefixed terms: `structural_category_novel_in_catalog` |
 
