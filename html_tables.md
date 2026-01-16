@@ -108,6 +108,9 @@ Perfect for downstream analysis! 🔬
 
 ---
 
+<img width="1311" height="610" alt="image" src="https://github.com/user-attachments/assets/78d870ec-8097-43a5-bb88-197d056f9204" />
+<img width="1310" height="722" alt="image" src="https://github.com/user-attachments/assets/122d64f3-57ea-4155-aeae-889e89f3f5fa" />
+
 ## 🎯 Real-World Use Cases
 
 ### 📄 Publication Data Sharing
