@@ -44,7 +44,7 @@ Everything else is optional (STAR junctions, CAGE peaks, etc.).
 
 ### Q: Can I use SQANTI-reads output?
 
-**A:** Yes! Use the `*_reads_classification.txt` files. See [SQANTI-reads Integration](sqanti_reads_integration.md).
+**A:** Yes! Use the `*_reads_classification.txt` files. See [SQANTI-reads Integration](sqanti_reads_integration).
 
 ### Q: What's the difference between GTF and classification files?
 
@@ -171,7 +171,7 @@ python sqanti3_to_UCSC.py ... --no-category-tracks
 - By category: `structural_category_novel_in_catalog`
 - Combined: `BRCA1 coding_coding strand_plus`
 
-See [Trix Search](trix_search.md) for more examples.
+See [Trix Search](trix_search) for more examples.
 
 ### Q: Why does my search return no results?
 
@@ -247,11 +247,11 @@ python sqanti3_to_UCSC.py ... --sort-by iso_exp
 
 ### Q: Why isn't my highest-expressed isoform showing first?
 
-**A:** BigBed format requires sorting by genomic position first. Within the same position, isoforms are sorted by your chosen metric. See [Isoform Ordering](isoform_ordering.md) for details.
+**A:** BigBed format requires sorting by genomic position first. Within the same position, isoforms are sorted by your chosen metric. See [Isoform Ordering](isoform_ordering) for details.
 
 ### Q: What sorting options are available?
 
-**A:** `none` (default), `iso_exp`, `length`, `FL`, `diff_to_TSS`, `diff_to_TTS`, `dist_to_CAGE_peak`, `dist_to_polyA_site`. See [Command Line Reference](command_line_reference.md#sort-by-options).
+**A:** `none` (default), `iso_exp`, `length`, `FL`, `diff_to_TSS`, `diff_to_TTS`, `dist_to_CAGE_peak`, `dist_to_polyA_site`. See [Command Line Reference](command_line_reference#sort-by-options).
 
 ---
 
@@ -259,7 +259,7 @@ python sqanti3_to_UCSC.py ... --sort-by iso_exp
 
 ### Q: Can I visualize multiple samples?
 
-**A:** Yes! Process each sample separately and load all hubs in UCSC. See [SQANTI-reads Integration](sqanti_reads_integration.md).
+**A:** Yes! Process each sample separately and load all hubs in UCSC. See [SQANTI-reads Integration](sqanti_reads_integration).
 
 ### Q: Can I merge multiple samples into one hub?
 
@@ -289,7 +289,7 @@ hubCheck hub.txt
 ### Q: Where can I get help?
 
 **A:**
-1. Check [Troubleshooting](troubleshooting.md)
+1. Check [Troubleshooting](troubleshooting)
 2. Search [GitHub Issues](https://github.com/ConesaLab/SQANTI-browser/issues)
 3. Open a new issue with:
    - Error message
@@ -301,9 +301,9 @@ hubCheck hub.txt
 
 ## 📚 See Also
 
-- **[Quick Reference](quick_reference.md)** - One-page cheat sheet
-- **[Troubleshooting](troubleshooting.md)** - Detailed error solutions
-- **[Command Line Reference](command_line_reference.md)** - All options explained
-- **[Usage Examples](usage_examples.md)** - More example commands
+- **[Quick Reference](quick_reference)** - One-page cheat sheet
+- **[Troubleshooting](troubleshooting)** - Detailed error solutions
+- **[Command Line Reference](command_line_reference)** - All options explained
+- **[Usage Examples](usage_examples)** - More example commands
 
 ---
