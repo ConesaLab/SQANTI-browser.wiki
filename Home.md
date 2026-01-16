@@ -11,7 +11,7 @@ Never used SQANTI-browser before? Follow this path:
 1. **[Quick Reference](quick_reference.md)** ⭐ - ONE-PAGE cheat sheet (start here!)
 2. **[Installation Guide](installation.md)** - Set up tools (5 minutes)
 3. **[Usage Examples](usage_examples.md)** - Run your first conversion
-4. **[GitHub Hosting Guide](hosting.md)** - Upload and view in UCSC
+4. **[Hosting Guide](hosting.md)** - Upload and view in UCSC
 
 Done! Your tracks are now in UCSC. 🎉
 
@@ -41,7 +41,7 @@ Done! Your tracks are now in UCSC. 🎉
 
 **Setup:**
 - [Installation Guide](installation.md)
-- [GitHub Hosting Guide](hosting.md)
+- [Hosting Guide](hosting.md)
 
 **Using SQANTI-browser:**
 - [Usage Examples](usage_examples.md)
