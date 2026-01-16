@@ -165,10 +165,10 @@ my_hub/
 
 ## 📚 Need More Details?
 
-- **Installation**: [Installation Guide](installation.md)
-- **All options**: [Command Line Reference](command_line_reference.md)
-- **Filtering**: [Filtering in UCSC](filtering_in_UCSC.md)
-- **Problems**: [Troubleshooting](troubleshooting.md)
-- **Multi-sample**: [SQANTI-reads Integration](sqanti_reads_integration.md)
+- **Installation**: [Installation Guide](installation)
+- **All options**: [Command Line Reference](command_line_reference)
+- **Filtering**: [Filtering in UCSC](filtering_in_UCSC)
+- **Problems**: [Troubleshooting](troubleshooting)
+- **Multi-sample**: [SQANTI-reads Integration](sqanti_reads_integration)
 
 ---
