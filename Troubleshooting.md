@@ -24,6 +24,50 @@
 2. Check that `hub.txt` URL is correct
 3. Verify all referenced files exist at the specified URLs
 4. Use raw URLs for GitHub (`https://raw.githubusercontent.com/...`)
+5. Validate your hub locally using `hubCheck` (see below)
+
+### Validating Your Hub Locally with hubCheck
+
+Before uploading your hub to UCSC, you can validate it locally using the `hubCheck` utility. This tool is automatically installed by the `install_ucsc_tools.sh` script.
+
+**Verify hubCheck is installed:**
+
+```bash
+# Check if hubCheck is available
+hubCheck 2>&1 | head -1
+
+# If not found, run the installation script
+bash install_ucsc_tools.sh
+```
+
+**Run hubCheck on your hub:**
+
+```bash
+# For a local hub (not yet uploaded)
+hubCheck -noTracks hub.txt
+
+# For a hub already uploaded to a web server
+hubCheck https://your-server.com/path/to/hub.txt
+
+# Check specific genome assembly
+hubCheck -genome=hg38 hub.txt
+
+# Verbose output for debugging
+hubCheck -verbose=2 hub.txt
+```
+
+**Common hubCheck errors and solutions:**
+
+| Error | Solution |
+|-------|----------|
+| `can't open hub.txt` | Check file path and permissions |
+| `genome not found` | Verify `genomes.txt` references correct assembly |
+| `trackDb.txt missing` | Ensure trackDb.txt exists in genome directory |
+| `bigDataUrl not found` | Check that all .bb files exist at specified paths |
+| `can't open bigBed file` | Verify bigBed files were created successfully |
+| `required setting missing` | Add missing fields to hub.txt or trackDb.txt |
+
+**Note:** For local validation (before upload), use the `-noTracks` flag to skip checking remote URLs. Once uploaded, run `hubCheck` with the full URL to validate the entire hub including all data files.
 
 ### Tracks Not Showing Changes
 
