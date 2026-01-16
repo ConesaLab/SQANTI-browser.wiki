@@ -60,6 +60,9 @@ Done! Your tracks are now in UCSC. 🎉
 
 ---
 
+<img width="1352" height="616" alt="image" src="https://github.com/user-attachments/assets/a4935b18-4ddd-487d-9220-8c733eced0c9" />
+<img width="1352" height="490" alt="image" src="https://github.com/user-attachments/assets/4eb95139-ab04-41e1-be43-e6788a11dc70" />
+
 ## ❓ Got Questions?
 
 - **[FAQ](faq)** - Answers to common questions
