@@ -15,6 +15,7 @@ You'll see dropdown menus, text boxes, and range sliders for filtering.
 ## Filter Types
 
 ### Range Values (Numeric Data)
+<img width="870" height="155" alt="image" src="https://github.com/user-attachments/assets/742a5ffa-8e97-483d-9eea-066480690278" />
 
 Set min/max values:
 
@@ -32,6 +33,7 @@ Set min/max values:
 | CDS_length | CDS length (bp) | 0 - 50,000 |
 
 ### Text Filters (Wildcard Search)
+<img width="898" height="118" alt="image" src="https://github.com/user-attachments/assets/78385364-d129-4637-b99f-7de91ee9a737" />
 
 Use `*` as wildcard:
 
@@ -41,6 +43,7 @@ Use `*` as wildcard:
 | associated_transcript | Reference ID | `ENST00000357654*`, `novel` |
 
 ### Dropdown Filters (Categorical Data)
+<img width="467" height="263" alt="image" src="https://github.com/user-attachments/assets/0d6fca0f-2954-4531-9515-20560d6f5e2b" />
 
 | Filter | Description | Example Values |
 |--------|-------------|----------------|
@@ -54,6 +57,10 @@ Use `*` as wildcard:
 | polyA_motif_found | PolyA motif | True, False |
 
 ---
+
+## Clear filters
+
+<img width="783" height="67" alt="image" src="https://github.com/user-attachments/assets/75689629-b003-4eec-8cfb-d1a872b375eb" />
 
 ## How to Apply Filters
 
@@ -69,6 +76,8 @@ Use `*` as wildcard:
 ---
 
 ## Density Visualization
+
+<img width="287" height="33" alt="image" src="https://github.com/user-attachments/assets/8d6a5291-0bbd-4043-9fe1-f04f2e790ee3" />
 
 Switch to **density mode** to see prevalence of features:
 - Helps understand exon diversity
