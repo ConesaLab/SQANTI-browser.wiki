@@ -42,6 +42,7 @@ https://github.com/username/repo/blob/main/hub.txt
 
 **How to get it:**
 - Click on `hub.txt` in your repo → Click **"Raw"** button → Copy URL
+<img width="863" height="70" alt="image" src="https://github.com/user-attachments/assets/08df110b-d0f3-4a92-8b35-376d7ae07cef" />
 
 **Or construct it:**
 ```
@@ -108,11 +109,21 @@ https://storage.googleapis.com/my-bucket/my_hub/hub.txt
 
 **Same steps for all hosting options:**
 
-1. Go to [genome.ucsc.edu](https://genome.ucsc.edu/)
-2. Click **My Data** → **Track Hubs** → **My Hubs**
-3. Paste your hub URL (must point to `hub.txt`)
-4. Click **Add Hub**
-5. Select genome and navigate to view tracks
+1. Go to [genome.ucsc.edu](https://genome.ucsc.edu/)  
+
+2. Click **My Data** → **Track Hubs**  
+
+<img width="1115" height="160" alt="image" src="https://github.com/user-attachments/assets/0322060e-3791-4f89-8134-2905541d174f" />  
+
+3. Paste your hub URL in the Connected Hubs tab (must point to `hub.txt`)  
+
+<img width="868" height="341" alt="image" src="https://github.com/user-attachments/assets/881af235-b707-42b8-8010-680fd63745c6" />  
+
+4. Click **Add Hub**  
+
+5. Select genome and navigate to view tracks  
+
+<img width="872" height="328" alt="image" src="https://github.com/user-attachments/assets/d9d70337-ca78-4324-944a-284a65b8fac6" />  
 
 **First time?** Tracks may load in "hide" mode - change to "full" or "pack" to see them.
 
