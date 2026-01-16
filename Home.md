@@ -8,10 +8,10 @@ Welcome to SQANTI-browser! This tool converts SQANTI3 outputs into interactive U
 
 Never used SQANTI-browser before? Follow this path:
 
-1. **[Quick Reference](quick_reference.md)** ⭐ - ONE-PAGE cheat sheet (start here!)
-2. **[Installation Guide](installation.md)** - Set up tools (5 minutes)
-3. **[Usage Examples](usage_examples.md)** - Run your first conversion
-4. **[Hosting Guide](hosting.md)** - Upload and view in UCSC
+1. **[Quick Reference](quick_reference)** ⭐ - ONE-PAGE cheat sheet (start here!)
+2. **[Installation Guide](installation)** - Set up tools (5 minutes)
+3. **[Usage Examples](usage_examples)** - Run your first conversion
+4. **[Hosting Guide](hosting)** - Upload and view in UCSC
 
 Done! Your tracks are now in UCSC. 🎉
 
@@ -35,35 +35,35 @@ Done! Your tracks are now in UCSC. 🎉
 ## 📚 Complete Documentation Index
 
 **Quick Start:**
-- 🚀 [Quick Reference](quick_reference.md) - One-page cheat sheet ⭐
-- ❓ [FAQ](faq.md) - Frequently asked questions
-- 📖 [Glossary](glossary.md) - Terms and definitions
+- 🚀 [Quick Reference](quick_reference) - One-page cheat sheet ⭐
+- ❓ [FAQ](faq) - Frequently asked questions
+- 📖 [Glossary](glossary) - Terms and definitions
 
 **Setup:**
-- [Installation Guide](installation.md)
-- [Hosting Guide](hosting.md)
+- [Installation Guide](installation)
+- [Hosting Guide](hosting)
 
 **Using SQANTI-browser:**
-- [Usage Examples](usage_examples.md)
-- [Command Line Reference](command_line_reference.md)
-- [Output Files](output_files.md)
+- [Usage Examples](usage_examples)
+- [Command Line Reference](command_line_reference)
+- [Output Files](output_files)
 
 **Features:**
-- [Filtering in UCSC](filtering_in_UCSC.md)
-- [Trix Search Syntax](trix_search.md)
-- [Isoform Ordering](isoform_ordering.md)
+- [Filtering in UCSC](filtering_in_UCSC)
+- [Trix Search Syntax](trix_search)
+- [Isoform Ordering](isoform_ordering)
 
 **Advanced:**
-- [Working with Custom Genomes](custom_genomes.md)
-- [SQANTI-reads Integration](sqanti_reads_integration.md)
+- [Working with Custom Genomes](custom_genomes)
+- [SQANTI-reads Integration](sqanti_reads_integration)
 
 ---
 
 ## ❓ Got Questions?
 
-- **[FAQ](faq.md)** - Answers to common questions
-- **[Glossary](glossary.md)** - What do all these terms mean?
-- **[Troubleshooting](troubleshooting.md)** - Something not working?
+- **[FAQ](faq)** - Answers to common questions
+- **[Glossary](glossary)** - What do all these terms mean?
+- **[Troubleshooting](troubleshooting)** - Something not working?
 
 ---
 
@@ -77,12 +77,12 @@ Done! Your tracks are now in UCSC. 🎉
 
 ## 💡 Pro Tips
 
-1. **Always start with the [Quick Reference](quick_reference.md)** - It has everything you need on one page!
+1. **Always start with the [Quick Reference](quick_reference)** - It has everything you need on one page!
 2. **Use `--tables`** to generate interactive HTML reports
 3. **Add `--refGTF`** to compare with reference annotation
 4. **Run `hubCheck`** before uploading to catch errors early
-5. **Check the [FAQ](faq.md)** before opening an issue
+5. **Check the [FAQ](faq)** before opening an issue
 
 ---
 
-**Ready to get started? → [Quick Reference](quick_reference.md)**
+**Ready to get started? → [Quick Reference](quick_reference)**
