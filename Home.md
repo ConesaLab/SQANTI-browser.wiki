@@ -49,6 +49,7 @@ Done! Your tracks are now in UCSC. 🎉
 - [Output Files](output_files)
 
 **Features:**
+- [Interactive HTML Tables](html_tables)
 - [Filtering in UCSC](filtering_in_UCSC)
 - [Trix Search Syntax](trix_search)
 - [Isoform Ordering](isoform_ordering)
