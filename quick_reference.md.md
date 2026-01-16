@@ -1,7 +1,5 @@
 # Quick Reference
 
-**[← Back to Home](home.md)**
-
 One-page cheat sheet for common SQANTI-browser tasks.
 
 ---
@@ -174,5 +172,3 @@ my_hub/
 - **Multi-sample**: [SQANTI-reads Integration](sqanti_reads_integration.md)
 
 ---
-
-**[← Back to Home](home.md)** | **[View Full Documentation](home.md)**
