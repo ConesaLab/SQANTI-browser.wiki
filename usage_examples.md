@@ -275,6 +275,7 @@ python sqanti3_to_UCSC.py \
 | Use `--validate-only` first | Catch errors before full run |
 | Run `hubCheck hub.txt` | Validate before upload |
 | Sort by `FL` | See highest expressed isoforms first |
+| Use `--no_highlight` | Disable highlighted isoforms |
 
 ---
 
