@@ -70,9 +70,6 @@ python sqanti3_to_UCSC.py \
 
 **When to use:** Publication-quality visualization with full validation
 
-<img width="1352" height="616" alt="image" src="https://github.com/user-attachments/assets/a4935b18-4ddd-487d-9220-8c733eced0c9" />
-<img width="1352" height="490" alt="image" src="https://github.com/user-attachments/assets/4eb95139-ab04-41e1-be43-e6788a11dc70" />
-
 ---
 
 ### 2. Custom Genome (Non-Model Organism)
@@ -117,7 +114,7 @@ python sqanti3_to_UCSC.py \
     --classification classification.txt \
     --genome hg38 \
     --output my_hub \
-    --sort-by iso_exp
+    --sort-by FL
 ```
 
 **When to use:** Want to prioritize viewing highly expressed isoforms
@@ -277,7 +274,7 @@ python sqanti3_to_UCSC.py \
 | Add `--refGTF` | Compare with reference annotation |
 | Use `--validate-only` first | Catch errors before full run |
 | Run `hubCheck hub.txt` | Validate before upload |
-| Sort by `iso_exp` | See highest expressed isoforms first |
+| Sort by `FL` | See highest expressed isoforms first |
 
 ---
 
