@@ -25,9 +25,9 @@ python sqanti3_to_UCSC.py \
 
 ## 📂 What's Included
 
-### One Table Per Category
+### A Complete Table and One Table Per Category
 
-Each structural category gets its own interactive HTML file:
+Besides a file for the whole transcriptome, each structural category gets its own interactive HTML file:
 
 ```
 table_reports/
@@ -40,6 +40,7 @@ table_reports/
 ├── 🟡 fusion_isoforms.html
 ├── 🟤 intergenic_isoforms.html
 └── 🔶 genic_intron_isoforms.html
+└── 😎 complete_transcriptome_isoforms.html
 ```
 
 **Each file:** All isoforms of that category + all 50+ classification metrics
