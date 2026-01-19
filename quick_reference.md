@@ -56,10 +56,9 @@ https://raw.githubusercontent.com/username/repo/main/hub.txt
 
 ### Step 3: Load in UCSC
 1. Go to [genome.ucsc.edu](https://genome.ucsc.edu/)
-2. **My Data** → **Track Hubs**
+2. **My Data** → **Track Hubs** → **My Hubs**
 3. Paste your raw URL
 4. Click **Add Hub**
-5. Click on Genome name
 
 ---
 
@@ -68,7 +67,7 @@ https://raw.githubusercontent.com/username/repo/main/hub.txt
 | Flag | What it does | When to use |
 |------|-------------|-------------|
 | `--tables` | Generate HTML reports | Always recommended |
-| `--sort-by iso_exp` | Sort by expression | Show highest expressed first |
+| `--sort-by FL` | Sort by expression | Show highest expressed first |
 | `--no-category-tracks` | Skip category tracks | Faster, simpler hub |
 | `--star-sj FILE` | Add junction track | You have STAR output |
 | `--CAGE_peak FILE` | Validate TSS | Assess 5' accuracy |
@@ -159,7 +158,7 @@ my_hub/
 1. **Always use `--tables`** for interactive HTML reports
 2. **Add `--refGTF`** to compare with reference annotation
 3. **Use `hubCheck`** before uploading to catch errors early
-4. **Sort by `iso_exp`** to see highest expressed isoforms first
+4. **Sort by `FL`** to see highest expressed isoforms first
 5. **Keep your hub small** - use `--no-category-tracks` if you have >50K transcripts
 
 ---
