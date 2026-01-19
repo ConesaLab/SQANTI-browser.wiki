@@ -69,6 +69,7 @@ https://raw.githubusercontent.com/username/repo/main/hub.txt
 | `--tables` | Generate HTML reports | Always recommended |
 | `--sort-by FL` | Sort by expression | Show highest expressed first |
 | `--no-category-tracks` | Skip category tracks | Faster, simpler hub |
+| `--no_highlight` | Disable highlighted isoforms | Uniform category colors |
 | `--star-sj FILE` | Add junction track | You have STAR output |
 | `--CAGE_peak FILE` | Validate TSS | Assess 5' accuracy |
 | `--polyA_peak FILE` | Validate TTS | Assess 3' accuracy |
