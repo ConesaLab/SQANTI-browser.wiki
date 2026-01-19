@@ -245,6 +245,13 @@ The `faToTwoBit` tool is included in `install_ucsc_tools.sh`.
 python sqanti3_to_UCSC.py ... --sort-by FL
 ```
 
+### Q: How do I turn off highlighted isoforms?
+
+**A:** Use `--no_highlight`:
+```bash
+python sqanti3_to_UCSC.py ... --no_highlight
+```
+
 ### Q: Why isn't my highest-expressed isoform showing first?
 
 **A:** BigBed format requires sorting by genomic position first. Within the same position, isoforms are sorted by your chosen metric. See [Isoform Ordering](isoform_ordering) for details.
