@@ -238,11 +238,11 @@ The `faToTwoBit` tool is included in `install_ucsc_tools.sh`.
 
 ## 📊 Sorting & Ordering
 
-### Q: How do I sort isoforms by expression?
+### Q: How do I sort isoforms by long-read expression?
 
-**A:** Use `--sort-by iso_exp`:
+**A:** Use `--sort-by FL`:
 ```bash
-python sqanti3_to_UCSC.py ... --sort-by iso_exp
+python sqanti3_to_UCSC.py ... --sort-by FL
 ```
 
 ### Q: Why isn't my highest-expressed isoform showing first?
