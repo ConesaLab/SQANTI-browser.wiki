@@ -64,9 +64,9 @@ Control how isoforms are ordered within each genomic position:
 | Option | Sorts By | Order |
 |--------|----------|-------|
 | `none` | No sorting (default) | Arbitrary |
-| `iso_exp` | Expression level | Highest first |
-| `length` | Transcript length | Longest first |
 | `FL` | Full-length read count | Most first |
+| `iso_exp` | Short read expression for this isoform | Highest first |
+| `length` | Transcript length | Longest first |
 | `diff_to_TSS` | Distance to reference TSS | Closest first |
 | `diff_to_TTS` | Distance to reference TTS | Closest first |
 | `dist_to_CAGE_peak` | Distance to CAGE peak | Closest first |
