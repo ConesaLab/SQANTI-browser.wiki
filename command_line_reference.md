@@ -56,6 +56,7 @@ Add optional tracks to assess transcript quality:
 | `--validate-only` | Check inputs without creating hub (fast) |
 | `--dry-run` | Process data but skip bigBed creation |
 | `--keep-temp` | Keep temporary files for inspection |
+| `--no_highlight` | Disable highlight coloring for top FL isoforms |
 
 ### Sorting Options
 
