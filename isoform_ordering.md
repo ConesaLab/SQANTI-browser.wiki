@@ -9,7 +9,7 @@ Control how transcripts are displayed in UCSC Genome Browser.
 Use `--sort-by` to prioritize which isoforms appear first **within each genomic position**:
 
 ```bash
-python sqanti3_to_UCSC.py ... --sort-by iso_exp
+python -m sqanti_browser ... --sort-by FL
 ```
 
 ⚠️ **Important:** You cannot globally reorder by expression due to bigBed format requirements.
@@ -23,7 +23,7 @@ python sqanti3_to_UCSC.py ... --sort-by iso_exp
 1. **Genomic Position** (required by bigBed, cannot change)
    - Sorted by chromosome, then start coordinate
    
-2. **Reference Transcript** (automatic)
+2. **Reference Transcript**
    - Groups isoforms from same reference
 
 3. **Your Chosen Metric** (optional, set with `--sort-by`)
@@ -50,7 +50,7 @@ python sqanti3_to_UCSC.py ... --sort-by iso_exp
 
 ### Sort by expression (recommended):
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --genome hg38 \
@@ -60,17 +60,17 @@ python sqanti3_to_UCSC.py \
 
 ### Sort by length:
 ```bash
-python sqanti3_to_UCSC.py ... --sort-by length
+python -m sqanti_browser ... --sort-by length
 ```
 
 ### Sort by CAGE validation:
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --genome hg38 \
     --output my_hub \
-    --CAGE_peak CAGE_peaks.bed \
+    --CAGE-peak CAGE_peaks.bed \
     --sort-by dist_to_CAGE_peak
 ```
 
@@ -120,10 +120,9 @@ If your sort column has NA values:
 
 | Tip | Why |
 |-----|-----|
-| Use `iso_exp` | See highest-expressed first within each position |
+| Use `FL` | See highest-expressed first within each position |
 | Use `none` (default) | Fastest processing, no sorting overhead |
 | Use `dist_to_CAGE_peak` | Prioritize validated TSS |
-| Use `FL` | Prioritize well-supported isoforms |
 
 ---
 
