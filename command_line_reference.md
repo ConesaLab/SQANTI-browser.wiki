@@ -4,9 +4,11 @@ Complete reference for all command-line options.
 
 ---
 
-## sqanti3_to_UCSC.py
+## sqanti_browser.py
 
 Main tool for converting SQANTI3 outputs to UCSC track hubs.
+
+**How to run:** Use `python -m sqanti_browser` (recommended), or `sqanti_browser` after `pip install -e .`, or `python sqanti_browser.py` from project root. See [Installation](installation#how-to-run) for details.
 
 ### Required Arguments
 
@@ -24,6 +26,8 @@ Main tool for converting SQANTI3 outputs to UCSC track hubs.
 | `--tables` | False | Generate interactive HTML reports (recommended) |
 | `--sort-by` | `none` | Sort isoforms by metric (see [options](#sorting-options)) |
 | `--no-category-tracks` | False | Skip individual category tracks (faster) |
+| `--category-tracks` | All | Only create tracks for listed categories. Comma-separated abbreviated names: FSM, ISM, NIC, NNC, antisense, genic_intron, genic_genomic (or genic), intergenic, fusion. Example: `--category-tracks FSM,ISM,NIC` |
+| `--no-highlight` | Disable highlight coloring for top FL isoforms |
 
 ### Genome Options
 
@@ -42,21 +46,12 @@ Add optional tracks to assess transcript quality:
 |----------|------------------|-------------|
 | `--refGTF` | Shows reference annotation | Always recommended! |
 | `--star-sj` | Short-read junction support | You have STAR output |
-| `--CAGE_peak` | Transcription start sites (5' ends) | Assess TSS accuracy |
-| `--polyA_peak` | Termination sites (3' ends) | Assess TTS accuracy |
+| `--CAGE-peak` | Transcription start sites (5' ends) | Assess TSS accuracy |
+| `--polyA-peak` | Termination sites (3' ends) | Assess TTS accuracy |
 
 **Where to get these files:**
 - **refGTF**: Same file used with SQANTI3 ([GENCODE](https://www.gencodegenes.org/), [Ensembl](https://www.ensembl.org/))
 - **CAGE/polyA**: See [SQANTI3 CAGE docs](https://github.com/ConesaLab/SQANTI3/wiki/Running-SQANTI3-Quality-Control#incorporating-cage-peak-data---cage_peak) and [polyA docs](https://github.com/ConesaLab/SQANTI3/wiki/Running-SQANTI3-Quality-Control#polya-site-data---polya_peak)
-
-### Debugging Options
-
-| Argument | What It Does |
-|----------|--------------|
-| `--validate-only` | Check inputs without creating hub (fast) |
-| `--dry-run` | Process data but skip bigBed creation |
-| `--keep-temp` | Keep temporary files for inspection |
-| `--no_highlight` | Disable highlight coloring for top FL isoforms |
 
 ### Sorting Options
 
@@ -75,11 +70,19 @@ Control how isoforms are ordered within each genomic position:
 
 **Note:** Sorting affects display order in UCSC but does NOT filter data. See [Isoform Ordering](isoform_ordering).
 
+### Debugging Options
+
+| Argument | What It Does |
+|----------|--------------|
+| `--validate-only` | Check inputs without creating hub (fast) |
+| `--dry-run` | Process data but skip bigBed creation |
+| `--keep-temp` | Keep temporary files for inspection |
+
 ---
 
-## filter_isoforms.py
+## src/filter_isoforms.py
 
-Generate standalone HTML reports without creating a track hub.
+Generate standalone HTML reports without creating a track hub. Run from the project root.
 
 ### Arguments
 
@@ -96,7 +99,7 @@ Generate standalone HTML reports without creating a track hub.
 ### Minimal Command
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
@@ -106,7 +109,7 @@ python sqanti3_to_UCSC.py \
 ### Recommended (With Tables)
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
@@ -117,15 +120,15 @@ python sqanti3_to_UCSC.py \
 ### Full Validation Tracks
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
     --genome hg38 \
     --refGTF reference.gtf \
     --star-sj SJ.out.tab \
-    --CAGE_peak CAGE_peaks.bed \
-    --polyA_peak polyA_peaks.bed \
+    --CAGE-peak CAGE_peaks.bed \
+    --polyA-peak polyA_peaks.bed \
     --tables \
     --sort-by iso_exp
 ```
@@ -133,7 +136,7 @@ python sqanti3_to_UCSC.py \
 ### Custom Genome
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
@@ -145,7 +148,7 @@ python sqanti3_to_UCSC.py \
 ### Standalone HTML Reports
 
 ```bash
-python filter_isoforms.py \
+python src/filter_isoforms.py \
     --classification classification.txt \
     --output-dir reports \
     --include-sequences
