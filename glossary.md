@@ -1,6 +1,7 @@
 # Glossary
 
-Common terms used in SQANTI-browser documentation.
+Common terms used in SQANTI-browser documentation.  
+Further information on SQANTI3 Quality Control features: [SQANTI3 wiki](https://github.com/ConesaLab/SQANTI3/wiki/Understanding-the-output-of-SQANTI3-QC#glossary-of-classification-file-columns-classificationtxt)
 
 ---
 
@@ -185,3 +186,4 @@ Common terms used in SQANTI-browser documentation.
 - **[Usage Examples](usage_examples)** - Practical examples
 
 ---
+
