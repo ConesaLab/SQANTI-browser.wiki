@@ -15,7 +15,7 @@ A `.2bit` file is a compact binary format that stores complete genome sequences.
 ## Quick Usage
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
@@ -67,7 +67,7 @@ conda install -c bioconda ucsc-fatotwobit
 faToTwoBit my_genome.fasta my_genome.2bit
 
 # 2. Run SQANTI-browser
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
