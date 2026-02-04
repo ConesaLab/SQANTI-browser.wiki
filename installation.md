@@ -33,11 +33,14 @@ conda install -c bioconda \
     ucsc-twobitinfo \
     ucsc-fatotwobit
 
-# Install Python dependencies
+# Install Python package (recommended)
+pip install -e .
+
+# Or deps only: pip install -r requirements.txt (then use python -m sqanti_browser)
 pip install -r requirements.txt
 ```
 
-Done! Skip to [Verify Installation](#verify-installation).
+Done! Skip to [Verify Installation](#verify-installation). Use `python -m sqanti_browser` so the active Python (e.g. conda) is always used.
 
 ---
 
@@ -53,7 +56,10 @@ cd SQANTI-browser
 # Run installer (downloads UCSC tools to ./bin)
 bash install_ucsc_tools.sh
 
-# Install Python dependencies
+# Install Python package (recommended)
+pip install -e .
+
+# Or deps only: pip install -r requirements.txt (then use python -m sqanti_browser)
 pip install -r requirements.txt
 ```
 
@@ -103,10 +109,11 @@ echo 'export PATH="$HOME/bin:$PATH"' >> ~/.bashrc  # or ~/.zshrc
 source ~/.bashrc  # or source ~/.zshrc
 ```
 
-### Install Python Dependencies
+### Install Python Package
 
 ```bash
-pip install pandas
+pip install -e .   # Recommended
+# Or: pip install -r requirements.txt   # Dependencies only
 ```
 
 </details>
@@ -118,25 +125,16 @@ pip install pandas
 Test that everything works:
 
 ```bash
-python test_installation.py
+python tests/test_sqanti_browser.py
 ```
 
-**Expected output:**
-```
-Testing UCSC tools...
-  ✓ gtfToGenePred - Found
-  ✓ genePredToBed - Found
-  ✓ bedToBigBed - Found
-  ✓ ixIxx - Found
-  ✓ hubCheck - Found
-  All UCSC tools are available!
+For a quick environment check (tools and Python deps only):
 
-Testing Python dependencies...
-  ✓ pandas - Available
-  All Python dependencies are available!
-
-🎉 All tests passed!
+```bash
+python tests/test_sqanti_browser.py --install-only
 ```
+
+**Expected output:** UCSC tools and Python dependencies should be reported as found.
 
 ---
 
@@ -145,7 +143,7 @@ Testing Python dependencies...
 Try the example to make sure everything works:
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf example/SQANTI3_QC_output/example_corrected.gtf \
     --classification example/SQANTI3_QC_output/example_classification.txt \
     --output test_hub \
@@ -162,7 +160,7 @@ Should complete in ~1 minute without errors.
 |---------|----------|
 | **"command not found"** | Tools not in PATH. Run: `export PATH="$HOME/bin:$PATH"` |
 | **Permission denied** | Don't use `sudo`. Install to `~/bin` instead of `/usr/local/bin` |
-| **Test script fails** | Run `python test_installation.py` to see which tool is missing |
+| **Test script fails** | Run `python tests/test_sqanti_browser.py --install-only` to see which tool is missing |
 | **wget not found** | Install wget: `brew install wget` (macOS) or `apt-get install wget` (Linux) |
 
 **Still having issues?** See [Troubleshooting](troubleshooting) for detailed solutions.
@@ -181,6 +179,35 @@ Should complete in ~1 minute without errors.
 | twoBitInfo | Extract chrom sizes | Custom genomes |
 | faToTwoBit | Create .2bit files | Custom genomes |
 | pandas | Data processing | Always |
+
+---
+
+## How to Run
+
+You can use any of these:
+
+| Command | When it works |
+|---------|---------------|
+| `python -m sqanti_browser` | Recommended. Uses whatever `python` is active (e.g. conda), avoiding wrong-Python / architecture issues. |
+| `sqanti_browser` | After `pip install -e .`, if you installed with the correct Python. |
+| `python sqanti_browser.py` | Uses the `python` in your PATH; run from project root; set `PYTHONPATH=.` if you get import errors. |
+
+---
+
+## Project Structure
+
+Run commands from the project root. If you get `ModuleNotFoundError: No module named 'src'`, set `PYTHONPATH=.`:
+
+```bash
+python -m sqanti_browser --help
+```
+
+| Path | Description |
+|------|-------------|
+| `sqanti_browser.py` | Main converter |
+| `src/filter_isoforms.py` | Standalone HTML report generator |
+| `example/example_usage.py` | Example workflow script |
+| `tests/test_sqanti_browser.py` | Test suite |
 
 ---
 
