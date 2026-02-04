@@ -12,5 +12,6 @@
 [Filtering in UCSC](filtering_in_UCSC)  
 [Trix Search Syntax](trix_search)  
 [Isoform Ordering](isoform_ordering)  
+[Custom Coloring](custom_palette)
 [Working with Custom Genomes](custom_genomes)  
 [SQANTI-reads Integration](sqanti_reads_integration)  
