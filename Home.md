@@ -23,7 +23,7 @@ Done! Your tracks are now in UCSC. 🎉
 |---------|-------------|
 | 🎨 Color-coded transcripts | Automatic coloring by structural category |
 | 📋 Dropdown filters | Easy filtering with dropdown menus |
-| 📊 Range sliders | Numeric filtering with sliders |
+| 📊 Range definition | Definition of ranges for numeric filtering |
 | 🔎 Trix search | Full-text search in UCSC browser |
 | 📈 Interactive HTML tables | Sortable, filterable, exportable tables |
 | 🗂️ Per-category tracks | Separate tracks for each category |
@@ -57,6 +57,7 @@ Done! Your tracks are now in UCSC. 🎉
 **Advanced:**
 - [Working with Custom Genomes](custom_genomes)
 - [SQANTI-reads Integration](sqanti_reads_integration)
+- [Defining Custom Colors](custom_palette)
 
 ---
 
