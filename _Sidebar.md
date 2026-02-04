@@ -15,3 +15,4 @@
 [Custom Coloring](custom_palette)  
 [Working with Custom Genomes](custom_genomes)  
 [SQANTI-reads Integration](sqanti_reads_integration)  
+[Troubleshooting](troubleshooting)
