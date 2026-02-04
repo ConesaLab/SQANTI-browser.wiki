@@ -10,7 +10,7 @@ Your track hub needs to be **publicly accessible via HTTP/HTTPS**. You can use:
 
 | Option | Best For | Setup Time |
 |--------|----------|------------|
-| **GitHub Pages** | Most users, free, easy | 5 minutes |
+| **GitHub Repositories** | Most users, free, easy | 5 minutes |
 | **Institutional Server** | Lab/university hosting | Varies |
 | **Cloud Storage** | Large files, high traffic | 10 minutes |
 | **Personal Web Server** | Full control | Varies |
@@ -144,7 +144,7 @@ https://storage.googleapis.com/my-bucket/my_hub/hub.txt
 
 ```bash
 # Regenerate hub locally
-python sqanti3_to_UCSC.py ...
+python -m sqanti_browser ...
 
 # Push updates
 git add .
@@ -165,7 +165,7 @@ Always validate your hub locally first:
 hubCheck hub.txt
 
 # Test inputs before generating hub
-python sqanti3_to_UCSC.py ... --validate-only
+python -m sqanti_browser ... --validate-only
 ```
 
 This catches errors before you upload!
