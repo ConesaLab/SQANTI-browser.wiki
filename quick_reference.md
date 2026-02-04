@@ -4,30 +4,38 @@ One-page cheat sheet for common SQANTI-browser tasks.
 
 ---
 
+## How to Run
+
+- **`python -m sqanti_browser`** — Recommended. Uses your active Python (e.g. conda).
+- **`sqanti_browser`** — After `pip install -e .` with the correct Python.
+- **`python sqanti_browser.py`** — From project root; set `PYTHONPATH=.` if needed.
+
+---
+
 ## ⚡ Most Common Commands
 
 ```bash
 # Basic conversion
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
     --genome hg38
 
 # With all validation tracks
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
     --genome hg38 \
     --star-sj SJ.out.tab \
-    --CAGE_peak CAGE_peaks.bed \
-    --polyA_peak polyA_peaks.bed \
+    --CAGE-peak CAGE_peaks.bed \
+    --polyA-peak polyA_peaks.bed \
     --refGTF reference.gtf \
     --tables
 
 # Custom genome (.2bit)
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
@@ -69,10 +77,11 @@ https://raw.githubusercontent.com/username/repo/main/hub.txt
 | `--tables` | Generate HTML reports | Always recommended |
 | `--sort-by FL` | Sort by expression | Show highest expressed first |
 | `--no-category-tracks` | Skip category tracks | Faster, simpler hub |
+| `--category-tracks FSM,ISM,NIC` | Only these categories | Custom subset of tracks |
 | `--no_highlight` | Disable highlighted isoforms | Uniform category colors |
 | `--star-sj FILE` | Add junction track | You have STAR output |
-| `--CAGE_peak FILE` | Validate TSS | Assess 5' accuracy |
-| `--polyA_peak FILE` | Validate TTS | Assess 3' accuracy |
+| `--CAGE-peak FILE` | Validate TSS | Assess 5' accuracy |
+| `--polyA-peak FILE` | Validate TTS | Assess 3' accuracy |
 | `--refGTF FILE` | Show reference | Compare with annotation |
 | `--twobit FILE` | Custom genome | Non-model organism |
 
@@ -125,16 +134,19 @@ predicted_NMD_True
 
 ```bash
 # Test your setup
-python test_installation.py
+python tests/test_sqanti_browser.py
 
 # Validate inputs only
-python sqanti3_to_UCSC.py ... --validate-only
+python -m sqanti_browser ... --validate-only
 
-# Validate hub structure
+# Validate hub structure (run from output directory)
 hubCheck hub.txt
 
 # Dry run (test without creating hub)
-python sqanti3_to_UCSC.py ... --dry-run
+python -m sqanti_browser ... --dry-run
+
+# Run example workflow
+python example/example_usage.py
 ```
 
 ---
