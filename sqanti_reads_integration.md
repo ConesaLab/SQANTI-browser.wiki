@@ -83,7 +83,7 @@ Process each sample individually:
 
 ```bash
 # Sample 1
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf SAMPLE001/sample1_PacBio_corrected.gtf \
     --classification SAMPLE001/sample1_PacBio_reads_classification.txt \
     --output hubs/sample1_PacBio_hub \
@@ -91,7 +91,7 @@ python sqanti3_to_UCSC.py \
     --tables
 
 # Sample 2
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf SAMPLE002/sample2_PacBio_corrected.gtf \
     --classification SAMPLE002/sample2_PacBio_reads_classification.txt \
     --output hubs/sample2_PacBio_hub \
@@ -99,7 +99,7 @@ python sqanti3_to_UCSC.py \
     --tables
 
 # Sample 3
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf SAMPLE003/sample3_ONT_corrected.gtf \
     --classification SAMPLE003/sample3_ONT_reads_classification.txt \
     --output hubs/sample3_ONT_hub \
@@ -131,7 +131,7 @@ tail -n +2 "$DESIGN_CSV" | while IFS=',' read -r sampleID file_acc rest; do
     OUTPUT="${OUTPUT_BASE}/${sampleID}_hub"
     
     if [[ -f "$GTF" && -f "$CLASSIFICATION" ]]; then
-        python sqanti3_to_UCSC.py \
+        python -m sqanti_browser \
             --gtf "$GTF" \
             --classification "$CLASSIFICATION" \
             --output "$OUTPUT" \
@@ -176,7 +176,7 @@ tail -n +2 "$DESIGN_CSV" | while IFS=',' read -r sampleID file_acc platform rest
     OUTPUT="${OUTPUT_BASE}/${sampleID}_hub"
     STAR_SJ="${STAR_SJ_DIR}/${file_acc}_SJ.out.tab"
     
-    CMD="python sqanti3_to_UCSC.py \
+    CMD="python -m sqanti_browser \
         --gtf $GTF \
         --classification $CLASSIFICATION \
         --output $OUTPUT \
@@ -276,7 +276,7 @@ process_sample() {
     sampleID=$1
     file_acc=$2
     
-    python sqanti3_to_UCSC.py \
+    python -m sqanti_browser \
         --gtf "${INPUT_DIR}/${file_acc}/${sampleID}_corrected.gtf" \
         --classification "${INPUT_DIR}/${file_acc}/${sampleID}_reads_classification.txt" \
         --output "${OUTPUT_BASE}/${sampleID}_hub" \
@@ -338,7 +338,7 @@ python sqanti3_reads.py \
 cd /path/to/SQANTI-browser
 
 for sample in sample1 sample2 sample3; do
-    python sqanti3_to_UCSC.py \
+    python -m sqanti_browser \
         --gtf ../SQANTI3/example/sqanti_reads_test/${sample}/${sample}_corrected.gtf \
         --classification ../SQANTI3/example/sqanti_reads_test/${sample}/${sample}_reads_classification.txt \
         --output hubs/${sample}_hub \
