@@ -78,7 +78,7 @@ https://raw.githubusercontent.com/username/repo/main/hub.txt
 | `--sort-by FL` | Sort by expression | Show highest expressed first |
 | `--no-category-tracks` | Skip category tracks | Faster, simpler hub |
 | `--category-tracks FSM,ISM,NIC` | Only these categories | Custom subset of tracks |
-| `--no_highlight` | Disable highlighted isoforms | Uniform category colors |
+| `--no-highlight` | Disable highlighted isoforms | Uniform category colors |
 | `--star-sj FILE` | Add junction track | You have STAR output |
 | `--CAGE-peak FILE` | Validate TSS | Assess 5' accuracy |
 | `--polyA-peak FILE` | Validate TTS | Assess 3' accuracy |
