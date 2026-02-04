@@ -67,8 +67,8 @@ output_directory/
 | `{genome}_sqanti3.bb` | All transcripts colored by structural category |
 | `{genome}_sqanti3_{category}.bb` | Transcripts of a single category |
 | `{genome}_star_sj.bb` | STAR splice junctions (if `--star-sj` used) |
-| `{genome}_cage_peaks.bb` | CAGE peaks for TSS validation (if `--CAGE_peak` used) |
-| `{genome}_polya_peaks.bb` | PolyA peaks for TTS validation (if `--polyA_peak` used) |
+| `{genome}_cage_peaks.bb` | CAGE peaks for TSS validation (if `--CAGE-peak` used) |
+| `{genome}_polya_peaks.bb` | PolyA peaks for TTS validation (if `--polyA-peak` used) |
 | `{genome}_reference.bb` | Reference genome annotation (if `--refGTF` used) |
 
 ### Trix Index Files (in genome subdirectory)
