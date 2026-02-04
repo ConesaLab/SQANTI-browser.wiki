@@ -24,6 +24,13 @@ conda install -c bioconda \
 pip install pandas
 ```
 
+### Q: Do I always need `-m` when running sqanti_browser?
+
+**A:** No. You can use any of these:
+- **`python -m sqanti_browser`** — Recommended. Uses whatever `python` is active (e.g. conda), avoiding wrong-Python or architecture issues (e.g. x86_64 vs ARM64 on Mac).
+- **`sqanti_browser`** — Works after `pip install -e .` if you installed with the correct Python.
+- **`python sqanti_browser.py`** — Uses the `python` in your PATH; run from project root; set `PYTHONPATH=.` if you get import errors.
+
 ### Q: Why do I get "command not found" errors?
 
 **A:** The UCSC tools aren't in your PATH. Either:
@@ -144,7 +151,14 @@ Use category tracks to focus on specific isoform types.
 
 **A:** Yes, use `--no-category-tracks`:
 ```bash
-python sqanti3_to_UCSC.py ... --no-category-tracks
+python -m sqanti_browser ... --no-category-tracks
+```
+
+### Q: Can I create only specific category tracks?
+
+**A:** Yes, use `--category-tracks` with abbreviated names (FSM, ISM, NIC, NNC, antisense, genic_intron, genic_genomic, intergenic, fusion):
+```bash
+python -m sqanti_browser ... --category-tracks FSM,ISM,NIC
 ```
 
 ---
@@ -189,7 +203,7 @@ See [Trix Search](trix_search) for more examples.
 
 **A:** Yes! Use the `--twobit` flag:
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --genome my_species_v1 \
@@ -217,15 +231,15 @@ The `faToTwoBit` tool is included in `install_ucsc_tools.sh`.
 
 **A:** Optional tracks that help assess transcript quality:
 - **STAR junctions** (`--star-sj`): Short-read splice junction support
-- **CAGE peaks** (`--CAGE_peak`): Validate transcription start sites (5' ends)
-- **PolyA peaks** (`--polyA_peak`): Validate termination sites (3' ends)
+- **CAGE peaks** (`--CAGE-peak`): Validate transcription start sites (5' ends)
+- **PolyA peaks** (`--polyA-peak`): Validate termination sites (3' ends)
 - **Reference** (`--refGTF`): Compare with reference annotation
 
 ### Q: When should I use validation tracks?
 
 **A:**
 - **Always use `--refGTF`** if you have the reference annotation
-- Use `--CAGE_peak` and `--polyA_peak` if you have validation data
+- Use `--CAGE-peak` and `--polyA-peak` if you have validation data
 - Use `--star-sj` if you performed short-read sequencing alongside long-read
 
 ### Q: Where do I get CAGE and polyA files?
@@ -242,14 +256,14 @@ The `faToTwoBit` tool is included in `install_ucsc_tools.sh`.
 
 **A:** Use `--sort-by FL`:
 ```bash
-python sqanti3_to_UCSC.py ... --sort-by FL
+python -m sqanti_browser ... --sort-by FL
 ```
 
 ### Q: How do I turn off highlighted isoforms?
 
 **A:** Use `--no_highlight`:
 ```bash
-python sqanti3_to_UCSC.py ... --no_highlight
+python -m sqanti_browser ... --no_highlight
 ```
 
 ### Q: Why isn't my highest-expressed isoform showing first?
@@ -281,13 +295,13 @@ python sqanti3_to_UCSC.py ... --no_highlight
 **A:**
 ```bash
 # Validate inputs
-python sqanti3_to_UCSC.py ... --validate-only
+python -m sqanti_browser ... --validate-only
 
 # Test without creating bigBed files
-python sqanti3_to_UCSC.py ... --dry-run
+python -m sqanti_browser ... --dry-run
 
 # Keep temporary files for inspection
-python sqanti3_to_UCSC.py ... --keep-temp
+python -m sqanti_browser ... --keep-temp
 
 # Validate hub structure
 hubCheck hub.txt
