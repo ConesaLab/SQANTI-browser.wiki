@@ -9,7 +9,7 @@ Practical examples for using SQANTI-browser.
 ### Most Basic Command
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
@@ -21,7 +21,7 @@ python sqanti3_to_UCSC.py \
 ### Recommended Command (With Tables)
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
@@ -35,7 +35,7 @@ Adds interactive HTML reports for exploring your data offline.
 
 ## 📦 After Generation → Upload
 
-See **[Hosting Guide](github_hosting)** for detailed upload instructions:
+See **[Hosting Guide](hosting)** for detailed upload instructions:
 - GitHub (easiest)
 - Institutional server
 - Cloud storage (AWS S3, Google Cloud)
@@ -49,15 +49,15 @@ See **[Hosting Guide](github_hosting)** for detailed upload instructions:
 ### 1. Add All Validation Tracks (Recommended!)
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --genome hg38 \
     --output my_hub \
     --refGTF reference.gtf \
     --star-sj SJ.out.tab \
-    --CAGE_peak CAGE_peaks.bed \
-    --polyA_peak polyA_peaks.bed \
+    --CAGE-peak CAGE_peaks.bed \
+    --polyA-peak polyA_peaks.bed \
     --tables
 ```
 
@@ -75,7 +75,7 @@ python sqanti3_to_UCSC.py \
 ### 2. Custom Genome (Non-Model Organism)
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --genome my_species_v1 \
@@ -92,7 +92,7 @@ python sqanti3_to_UCSC.py \
 ### 3. Large Dataset (Faster Processing)
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --genome hg38 \
@@ -106,10 +106,27 @@ python sqanti3_to_UCSC.py \
 
 ---
 
-### 4. Sort by Expression (Show Top Expressed First)
+### 4. Subset of Category Tracks
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
+    --gtf corrected.gtf \
+    --classification classification.txt \
+    --genome hg38 \
+    --output my_hub \
+    --category-tracks FSM,ISM,NIC
+```
+
+**When to use:** Want only FSM, ISM, and NIC tracks (not all nine categories)
+
+**Valid abbreviations:** FSM, ISM, NIC, NNC, antisense, genic_intron, genic_genomic (or genic), intergenic, fusion
+
+---
+
+### 5. Sort by Expression (Show Top Expressed First)
+
+```bash
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --genome hg38 \
@@ -142,7 +159,7 @@ See [Isoform Ordering](isoform_ordering) for details.
 ### CAGE Peaks (TSS Validation)
 
 ```bash
---CAGE_peak path/to/CAGE_peaks.bed
+--CAGE-peak path/to/CAGE_peaks.bed
 ```
 
 **What it does:** Validates transcription start sites (5' ends)
@@ -156,7 +173,7 @@ See [Isoform Ordering](isoform_ordering) for details.
 ### PolyA Peaks (TTS Validation)
 
 ```bash
---polyA_peak path/to/polyA_peaks.bed
+--polyA-peak path/to/polyA_peaks.bed
 ```
 
 **What it does:** Validates transcription termination sites (3' ends)
@@ -197,7 +214,7 @@ See [Isoform Ordering](isoform_ordering) for details.
 
 ```bash
 # Quick validation (1 second)
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --genome hg38 \
@@ -205,7 +222,7 @@ python sqanti3_to_UCSC.py \
     --validate-only
 
 # Full dry run (processes data but doesn't create bigBeds)
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --genome hg38 \
@@ -220,7 +237,7 @@ python sqanti3_to_UCSC.py \
 Generate reports **without** creating a track hub:
 
 ```bash
-python filter_isoforms.py \
+python src/filter_isoforms.py \
     --classification classification.txt \
     --output-dir reports
 ```
@@ -228,7 +245,7 @@ python filter_isoforms.py \
 **With ORF sequences:**
 
 ```bash
-python filter_isoforms.py \
+python src/filter_isoforms.py \
     --classification classification.txt \
     --output-dir reports \
     --include-sequences
@@ -240,11 +257,17 @@ python filter_isoforms.py \
 
 ## 🎓 Example Dataset
 
+Run the example workflow script to see commands and parameters:
+
+```bash
+python example/example_usage.py
+```
+
 Try SQANTI-browser with the included example:
 
 ```bash
 # Basic example
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf example/SQANTI3_QC_output/example_corrected.gtf \
     --classification example/SQANTI3_QC_output/example_classification.txt \
     --output example_output \
@@ -252,15 +275,15 @@ python sqanti3_to_UCSC.py \
     --tables
 
 # With all validation tracks
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf example/SQANTI3_QC_output/example_corrected.gtf \
     --classification example/SQANTI3_QC_output/example_classification.txt \
     --genome hg38 \
     --output example_output \
     --chrom-sizes example/SQANTI3_QC_output/chrom.sizes \
     --star-sj example/SQANTI3_QC_output/exampleSJ.out.tab \
-    --CAGE_peak example/SQANTI3_QC_output/chr22.human.refTSS_v3.1.hg38.bed \
-    --polyA_peak example/SQANTI3_QC_output/polyApeaks.atlas.GRCh38.bed \
+    --CAGE-peak example/SQANTI3_QC_output/chr22.human.refTSS_v3.1.hg38.bed \
+    --polyA-peak example/SQANTI3_QC_output/polyApeaks.atlas.GRCh38.bed \
     --tables
 ```
 
@@ -283,7 +306,7 @@ python sqanti3_to_UCSC.py \
 
 - **[Quick Reference](quick_reference)** - One-page cheat sheet
 - **[Command Line Reference](command_line_reference)** - All options explained
-- **[Hosting Guide](github_hosting)** - Upload your hub
+- **[Hosting Guide](hosting)** - Upload your hub
 - **[Custom Genomes](custom_genomes)** - Working with .2bit files
 - **[SQANTI-reads Integration](sqanti_reads_integration)** - Multi-sample experiments
 
