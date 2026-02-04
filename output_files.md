@@ -128,6 +128,8 @@ All columns from the classification file are included, such as:
 - `iso_exp`
 - `FL`
 - And many more...
+  
+**For explanation of all columns, please refer to [SQANTI3 wiki](https://github.com/ConesaLab/SQANTI3/wiki/Understanding-the-output-of-SQANTI3-QC#glossary-of-classification-file-columns-classificationtxt)**
 
 ---
 
