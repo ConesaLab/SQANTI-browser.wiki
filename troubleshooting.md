@@ -10,10 +10,10 @@ Before diving into specific issues:
 
 ```bash
 # Test your installation
-python test_installation.py
+python tests/test_sqanti_browser.py --install-only
 
 # Validate inputs before processing
-python sqanti3_to_UCSC.py ... --validate-only
+python -m sqanti_browser ... --validate-only
 
 # Validate generated hub
 hubCheck hub.txt
@@ -168,7 +168,7 @@ ls output_dir/genome/trix.*
 2. **Remove special characters** from transcript IDs
 3. **Use --keep-temp** to inspect intermediate files:
    ```bash
-   python sqanti3_to_UCSC.py ... --keep-temp
+   python -m sqanti_browser ... --keep-temp
    ```
 
 ### Memory Issues
@@ -181,7 +181,7 @@ ls output_dir/genome/trix.*
 2. Use machine with more RAM (4GB+ recommended)
 3. Use `--no-category-tracks` to reduce processing:
    ```bash
-   python sqanti3_to_UCSC.py ... --no-category-tracks
+   python -m sqanti_browser ... --no-category-tracks
    ```
 
 ### Validation Tracks Filtered Out
@@ -198,21 +198,21 @@ ls output_dir/genome/trix.*
 
 Check inputs without processing:
 ```bash
-python sqanti3_to_UCSC.py ... --validate-only
+python -m sqanti_browser ... --validate-only
 ```
 
 ### Dry Run
 
 Process data but skip bigBed creation:
 ```bash
-python sqanti3_to_UCSC.py ... --dry-run
+python -m sqanti_browser ... --dry-run
 ```
 
 ### Keep Temporary Files
 
 Preserve intermediate files for inspection:
 ```bash
-python sqanti3_to_UCSC.py ... --keep-temp
+python -m sqanti_browser ... --keep-temp
 ```
 
 ---
@@ -240,13 +240,13 @@ bedToBigBed 2>&1 | head -1
 **Still stuck?**
 
 1. Check [GitHub Issues](https://github.com/ConesaLab/SQANTI-browser/issues)
-2. Run `python test_installation.py`
+2. Run `python tests/test_sqanti_browser.py --install-only`
 3. Open new issue with:
    - Error message (full output)
    - Command used
    - Input file sizes
    - System info (OS, Python version)
-   - Output of `test_installation.py`
+   - Output of `tests/test_sqanti_browser.py --install-only`
 
 ---
 
@@ -255,6 +255,10 @@ bedToBigBed 2>&1 | head -1
 - **[FAQ](faq)** - Common questions
 - **[Installation](installation)** - Setup help
 - **[Quick Reference](quick_reference)** - Common commands
+
+---
+
+
 
 ---
 
