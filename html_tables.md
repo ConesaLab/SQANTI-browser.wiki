@@ -9,7 +9,7 @@ Explore your data **offline** with interactive, filterable HTML reports - no UCS
 When you use the `--tables` flag, SQANTI-browser generates **beautiful, interactive HTML reports** that let you explore your classification data in any web browser.
 
 ```bash
-python sqanti3_to_UCSC.py \
+python -m sqanti_browser \
     --gtf corrected.gtf \
     --classification classification.txt \
     --output my_hub \
@@ -199,7 +199,7 @@ Tables include **50+ metrics** from your classification file:
 - ORF info: ORF_length, CDS_length
 - And much more! 🎉
 
-**⚠️ Exception:** `ORF_seq` excluded by default (too huge!). Use `filter_isoforms.py --include-sequences` if you really need it.
+**⚠️ Exception:** `ORF_seq` excluded by default (too huge!). Use `python src/filter_isoforms.py --include-sequences` if you really need it.
 
 ### 🌐 Browser Compatibility
 
@@ -228,7 +228,7 @@ Works everywhere:
 Generate HTML tables **without** creating a UCSC hub:
 
 ```bash
-python filter_isoforms.py \
+python src/filter_isoforms.py \
     --classification classification.txt \
     --output-dir reports
 ```
@@ -237,7 +237,7 @@ python filter_isoforms.py \
 
 **With ORF sequences:**
 ```bash
-python filter_isoforms.py \
+python src/filter_isoforms.py \
     --classification classification.txt \
     --output-dir reports \
     --include-sequences
