@@ -8,7 +8,7 @@ How to use the interactive filters in UCSC Genome Browser.
 
 **Right-click on your track → Select "Configure"**
 
-You'll see dropdown menus, text boxes, and range sliders for filtering.
+You'll see dropdown menus, text boxes, and range definition spaces for filtering.
 
 ---
 
@@ -21,8 +21,8 @@ Set min/max values:
 
 | Filter | Description | Typical Range |
 |--------|-------------|---------------|
-| length | Transcript length (bp) | 0 - 100,000 |
-| exons | Number of exons | 1 - 200 |
+| length | Transcript length (bp) | 0 - 150,000 |
+| exons | Number of exons | 1 - 400 |
 | iso_exp | Expression (TPM) | 0 - 100,000 |
 | FL | Full-length reads | 0 - 10,000 |
 | diff_to_TSS | Distance to ref TSS (bp) | -100,000 to 100,000 |
