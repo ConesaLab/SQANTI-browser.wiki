@@ -29,6 +29,8 @@ The recommended approach is to create separate UCSC track hubs for each sample i
 - Complete access to all SQANTI-browser filtering features per sample
 - Easy comparison by loading multiple hubs in UCSC
 
+**Tip:** When you load several hubs at once, use **`--hub-name`** to give each hub a distinct display name. Track labels will be prefixed (e.g. "Sample1 SQANTI3 Transcripts", "Sample2 SQANTI3 Transcripts"), so you can tell which sample each track belongs to in the browser.
+
 ---
 
 ## Step-by-Step Guide
@@ -88,6 +90,7 @@ python -m sqanti_browser \
     --classification SAMPLE001/sample1_PacBio_reads_classification.txt \
     --output hubs/sample1_PacBio_hub \
     --genome hg38 \
+    --hub-name "sample1_PacBio" \
     --tables
 
 # Sample 2
@@ -96,6 +99,7 @@ python -m sqanti_browser \
     --classification SAMPLE002/sample2_PacBio_reads_classification.txt \
     --output hubs/sample2_PacBio_hub \
     --genome hg38 \
+    --hub-name "sample2_PacBio" \
     --tables
 
 # Sample 3
@@ -104,6 +108,7 @@ python -m sqanti_browser \
     --classification SAMPLE003/sample3_ONT_reads_classification.txt \
     --output hubs/sample3_ONT_hub \
     --genome hg38 \
+    --hub-name "sample3_ONT" \
     --tables
 ```
 
@@ -136,6 +141,7 @@ tail -n +2 "$DESIGN_CSV" | while IFS=',' read -r sampleID file_acc rest; do
             --classification "$CLASSIFICATION" \
             --output "$OUTPUT" \
             --genome "$GENOME" \
+            --hub-name "$sampleID" \
             --tables
         
         echo "✓ Completed: $sampleID"
@@ -181,6 +187,7 @@ tail -n +2 "$DESIGN_CSV" | while IFS=',' read -r sampleID file_acc platform rest
         --classification $CLASSIFICATION \
         --output $OUTPUT \
         --genome $GENOME \
+        --hub-name $sampleID \
         --refGTF $REF_GTF \
         --tables"
     
@@ -308,10 +315,11 @@ These columns are searchable in UCSC and can be used for filtering, allowing you
 
 Once all hubs are loaded:
 
-1. **Side-by-side viewing**: Open multiple browser windows with different samples
-2. **Toggle tracks**: Turn sample tracks on/off to compare
-3. **Filter independently**: Each hub has its own filtering capabilities
-4. **Export comparisons**: Take screenshots or export track images for figures
+1. **Distinct track names**: If you used **`--hub-name`** (recommended), each track is prefixed with the hub name (e.g. "sample1_PacBio SQANTI3 Transcripts", "sample2_PacBio SQANTI3 Transcripts"). You can tell at a glance which sample each track belongs to.
+2. **Side-by-side viewing**: Open multiple browser windows with different samples
+3. **Toggle tracks**: Turn sample tracks on/off to compare
+4. **Filter independently**: Each hub has its own filtering capabilities
+5. **Export comparisons**: Take screenshots or export track images for figures
 
 ---
 
@@ -343,6 +351,7 @@ for sample in sample1 sample2 sample3; do
         --classification ../SQANTI3/example/sqanti_reads_test/${sample}/${sample}_reads_classification.txt \
         --output hubs/${sample}_hub \
         --genome hg38 \
+        --hub-name "$sample" \
         --refGTF ../SQANTI3/data/reference/gencode.v38.basic_chr22.gtf \
         --tables
 done
@@ -371,6 +380,10 @@ A: Upload all hub directories to a web-accessible location (GitHub, lab server, 
 ### Q: What if I have different genomes across samples?
 
 A: Process samples separately with their respective genome names (e.g., `--genome hg38` for human, `--genome mm10` for mouse). UCSC will handle multiple genomes.
+
+### Q: Why do all my tracks show the same name when I load multiple hubs?
+
+A: By default, every hub uses the same track labels (e.g. "SQANTI3 Transcripts", "SQANTI3 full-splice_match transcripts"). When you load several hubs to compare samples, use **`--hub-name`** so each hub (and all its tracks) gets a distinct prefix. For example, `--hub-name "Sample1"` and `--hub-name "Sample2"` produce "Sample1 SQANTI3 Transcripts" and "Sample2 SQANTI3 Transcripts" in the track list, making comparison much easier.
 
 ---
 
