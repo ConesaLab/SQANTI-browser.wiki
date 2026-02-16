@@ -24,10 +24,10 @@ Main tool for converting SQANTI3 outputs to UCSC track hubs.
 | Argument | Default | Description |
 |----------|---------|-------------|
 | `--tables` | False | Generate interactive HTML reports (recommended) |
-| `--sort-by` | `none` | Sort isoforms by metric (see [options](#sorting-options)) |
+| `--sort-by` | `basic` | Sort isoforms. `basic` (default), `none` (preserve GTF order), or metric (see [options](#sorting-options)) |
 | `--no-category-tracks` | False | Skip individual category tracks (faster) |
 | `--category-tracks` | All | Only create tracks for listed categories. Comma-separated abbreviated names: FSM, ISM, NIC, NNC, antisense, genic_intron, genic_genomic (or genic), intergenic, fusion. Example: `--category-tracks FSM,ISM,NIC` |
-| `--no-highlight` | Disable highlight coloring for top FL isoforms |
+| `--hub-name` | (none) | Display name for this hub and prefix for all track labels. Use when loading multiple hubs to compare (e.g. SQANTI-reads samples). Tracks appear as "Name SQANTI3 Transcripts", "Name full-splice_match", etc. |
 
 ### Genome Options
 
@@ -53,6 +53,15 @@ Add optional tracks to assess transcript quality:
 - **refGTF**: Same file used with SQANTI3 ([GENCODE](https://www.gencodegenes.org/), [Ensembl](https://www.ensembl.org/))
 - **CAGE/polyA**: See [SQANTI3 CAGE docs](https://github.com/ConesaLab/SQANTI3/wiki/Running-SQANTI3-Quality-Control#incorporating-cage-peak-data---cage_peak) and [polyA docs](https://github.com/ConesaLab/SQANTI3/wiki/Running-SQANTI3-Quality-Control#polya-site-data---polya_peak)
 
+### Debugging Options
+
+| Argument | What It Does |
+|----------|--------------|
+| `--validate-only` | Check inputs without creating hub (fast) |
+| `--dry-run` | Process data but skip bigBed creation |
+| `--keep-temp` | Keep temporary files for inspection |
+| `--no-highlight` | Disable highlight coloring for top FL isoforms |
+
 ### Sorting Options
 
 Control how isoforms are ordered within each genomic position:
@@ -69,14 +78,6 @@ Control how isoforms are ordered within each genomic position:
 | `dist_to_polyA_site` | Distance to polyA site | Closest first |
 
 **Note:** Sorting affects display order in UCSC but does NOT filter data. See [Isoform Ordering](isoform_ordering).
-
-### Debugging Options
-
-| Argument | What It Does |
-|----------|--------------|
-| `--validate-only` | Check inputs without creating hub (fast) |
-| `--dry-run` | Process data but skip bigBed creation |
-| `--keep-temp` | Keep temporary files for inspection |
 
 ---
 
