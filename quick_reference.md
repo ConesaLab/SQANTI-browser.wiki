@@ -75,9 +75,10 @@ https://raw.githubusercontent.com/username/repo/main/hub.txt
 | Flag | What it does | When to use |
 |------|-------------|-------------|
 | `--tables` | Generate HTML reports | Always recommended |
-| `--sort-by FL` | Sort by expression | Show highest expressed first |
+| `--sort-by` | Sort isoforms | `basic` (default), `none` (GTF order), or metric (FL, iso_exp, etc.) |
 | `--no-category-tracks` | Skip category tracks | Faster, simpler hub |
 | `--category-tracks FSM,ISM,NIC` | Only these categories | Custom subset of tracks |
+| `--hub-name NAME` | Prefix for hub and track labels | **Compare multiple hubs** (e.g. SQANTI-reads samples) |
 | `--no-highlight` | Disable highlighted isoforms | Uniform category colors |
 | `--star-sj FILE` | Add junction track | You have STAR output |
 | `--CAGE-peak FILE` | Validate TSS | Assess 5' accuracy |
