@@ -8,9 +8,10 @@ Quick guide to installing SQANTI-browser and its dependencies.
 
 | If you have... | Use this method | Time |
 |----------------|-----------------|------|
-| Conda/Mamba | **Option 1: Conda** (easiest) | 2 min |
+| Conda/Mamba | **Option 1: Conda** (easiest) | 2-5 min |
 | No conda | **Option 2: Auto-install script** | 5 min |
-| Want manual control | Option 3: Manual | 10 min |
+| Want manual control | Option 3: Manual | 5 min |
+| Container | **Option 4: Docker/Singularity** | 2-5 min |
 
 ---
 
@@ -19,25 +20,19 @@ Quick guide to installing SQANTI-browser and its dependencies.
 **Easiest method** - installs everything with one command:
 
 ```bash
-# Clone repository
-git clone https://github.com/conesalab/SQANTI-browser.git
-cd SQANTI-browser
+# Download latest release
+wget https://github.com/ConesaLab/SQANTI-browser/releases/download/v1.1.0/sqanti_browser-1.1.0.tar.gz
+tar -xzvf sqanti_browser-1.1.0.tar.gz
+cd sqanti_browser-1.1.0
 
-# Install all tools
-conda install -c bioconda \
-    ucsc-gtftogenepred \
-    ucsc-genepredtobed \
-    ucsc-bedtobigbed \
-    ucsc-ixixx \
-    ucsc-hubcheck \
-    ucsc-twobitinfo \
-    ucsc-fatotwobit
+# Create environment with all dependencies (including UCSC tools)
+conda env create -f environment.yml
 
-# Install Python package (recommended)
+# Activate environment
+conda activate sqanti-browser
+
+# Install package in editable mode
 pip install -e .
-
-# Or deps only: pip install -r requirements.txt (then use python -m sqanti_browser)
-pip install -r requirements.txt
 ```
 
 Done! Skip to [Verify Installation](#verify-installation). Use `python -m sqanti_browser` so the active Python (e.g. conda) is always used.
@@ -49,9 +44,10 @@ Done! Skip to [Verify Installation](#verify-installation). Use `python -m sqanti
 **If you don't have conda** - automated script downloads tools:
 
 ```bash
-# Clone repository
-git clone https://github.com/conesalab/SQANTI-browser.git
-cd SQANTI-browser
+# Download latest release
+wget https://github.com/ConesaLab/SQANTI-browser/releases/download/v1.1.0/sqanti_browser-1.1.0.tar.gz
+tar -xzvf sqanti_browser-1.1.0.tar.gz
+cd sqanti_browser-1.1.0
 
 # Run installer (downloads UCSC tools to ./bin)
 bash install_ucsc_tools.sh
@@ -117,6 +113,41 @@ pip install -e .   # Recommended
 ```
 
 </details>
+
+---
+
+## Option 4: Docker / Singularity
+
+If you prefer containerized execution, a docker container is available from version 1.1.0 onwards in dockerhub  
+<mark>docker pull anaconesalab/sqanti-browser</mark>  
+On the other hand, the dockerfile is available in the main branch of the git repository.
+
+**Docker:**
+```bash
+# Build
+docker build -t sqanti-browser:latest .
+
+# Run
+docker run -v $(pwd):/data sqanti-browser:latest \
+    --gtf /data/corrected.gtf \
+    --classification /data/classification.txt \
+    --output /data/my_hub \
+    --genome hg38
+```
+
+**Singularity:**  
+The dockerfile is available in the main branch of the git repository.  
+```bash
+# Build
+singularity build sqanti-browser.sif Singularity.def
+
+# Run
+singularity run sqanti-browser.sif \
+    --gtf corrected.gtf \
+    --classification classification.txt \
+    --output my_hub \
+    --genome hg38
+```
 
 ---
 
