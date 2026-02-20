@@ -16,8 +16,12 @@ One-page cheat sheet for common SQANTI-browser tasks.
 
 **Conda (Easy)**
 ```bash
+wget https://github.com/ConesaLab/SQANTI-browser/releases/download/v1.1.0/sqanti_browser-1.1.0.tar.gz
+tar -xzvf sqanti_browser-1.1.0.tar.gz
+cd sqanti_browser-1.1.0
 conda env create -f environment.yml
 conda activate sqanti-browser
+pip install -e .
 ```
 ## Example runs
 
