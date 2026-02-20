@@ -12,7 +12,14 @@ One-page cheat sheet for common SQANTI-browser tasks.
 
 ---
 
-## ⚡ Most Common Commands
+## ⚡ Installation
+
+**Conda (Easy)**
+```bash
+conda env create -f environment.yml
+conda activate sqanti-browser
+```
+## Example runs
 
 ```bash
 # Basic conversion
