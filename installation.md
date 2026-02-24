@@ -170,6 +170,14 @@ For a quick environment check (tools and Python deps only):
 ```bash
 python tests/test_sqanti_browser.py --install-only
 ```
+  
+For checking it with singularity
+```bash
+singularity exec \
+    --bind $(pwd):/data \
+    sqanti-browser.sif \
+    python /data/tests/test_sqanti_browser.py
+```
 
 **Expected output:** UCSC tools and Python dependencies should be reported as found.
 
