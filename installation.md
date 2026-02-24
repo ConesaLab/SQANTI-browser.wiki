@@ -37,6 +37,12 @@ pip install -e .
 
 Done! Skip to [Verify Installation](#verify-installation). Use `python -m sqanti_browser` so the active Python (e.g. conda) is always used.
 
+:warning: If you get an error about libssl.so.1.0.0, you can fix it running these commands:
+```
+    # Link the newer libssl to the old name (hack for bioconda tools)
+    ln -s $CONDA_PREFIX/lib/libssl.so.1.1 $CONDA_PREFIX/lib/libssl.so.1.0.0
+    ln -s $CONDA_PREFIX/lib/libcrypto.so.1.1 $CONDA_PREFIX/lib/libcrypto.so.1.0.0
+```
 ---
 
 ## Option 2: Auto-Install Script
