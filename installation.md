@@ -21,9 +21,9 @@ Quick guide to installing SQANTI-browser and its dependencies.
 
 ```bash
 # Download latest release
-wget https://github.com/ConesaLab/SQANTI-browser/releases/download/v1.1.0/sqanti_browser-1.1.0.tar.gz
-tar -xzvf sqanti_browser-1.1.0.tar.gz
-cd sqanti_browser-1.1.0
+wget https://github.com/ConesaLab/SQANTI-browser/releases/download/v1.1.1/sqanti_browser-1.1.1.tar.gz
+tar -xzvf sqanti_browser-1.1.1.tar.gz
+cd sqanti_browser-1.1.1
 
 # Create environment with all dependencies (including UCSC tools)
 conda env create -f environment.yml
@@ -51,9 +51,9 @@ Done! Skip to [Verify Installation](#verify-installation). Use `python -m sqanti
 
 ```bash
 # Download latest release
-wget https://github.com/ConesaLab/SQANTI-browser/releases/download/v1.1.0/sqanti_browser-1.1.0.tar.gz
-tar -xzvf sqanti_browser-1.1.0.tar.gz
-cd sqanti_browser-1.1.0
+wget https://github.com/ConesaLab/SQANTI-browser/releases/download/v1.1.1/sqanti_browser-1.1.1.tar.gz
+tar -xzvf sqanti_browser-1.1.1.tar.gz
+cd sqanti_browser-1.1.1
 
 # Run installer (downloads UCSC tools to ./bin)
 bash install_ucsc_tools.sh
