@@ -96,6 +96,8 @@ https://raw.githubusercontent.com/username/repo/main/hub.txt
 | `--polyA-peak FILE` | Validate TTS | Assess 3' accuracy |
 | `--refGTF FILE` | Show reference | Compare with annotation |
 | `--twobit FILE` | Custom genome | Non-model organism |
+| `--trix` | True | Explicitly enable Trix index generation (default behavior; requires `ixIxx` in PATH) |
+| `--no-trix` | False | Disable Trix index generation (skip creating `trix.ix`/`trix.ixx`) |
 
 ---
 
@@ -173,7 +175,7 @@ my_hub/
     ├── hg38_sqanti3.bb        ← Main track (all transcripts)
     ├── hg38_sqanti3_*.bb      ← Category tracks
     ├── trackDb.txt
-    └── trix.ix/ixx            ← Search indexes
+    └── trix.ix/ixx            ← Search indexes (big file)
 ```
 
 ---
