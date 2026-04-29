@@ -28,6 +28,8 @@ Main tool for converting SQANTI3 outputs to UCSC track hubs.
 | `--no-category-tracks` | False | Skip individual category tracks (faster) |
 | `--category-tracks` | All | Only create tracks for listed categories. Comma-separated abbreviated names: FSM, ISM, NIC, NNC, antisense, genic_intron, genic_genomic (or genic), intergenic, fusion. Example: `--category-tracks FSM,ISM,NIC` |
 | `--hub-name` | (none) | Display name for this hub and prefix for all track labels. Use when loading multiple hubs to compare (e.g. SQANTI-reads samples). Tracks appear as "Name SQANTI3 Transcripts", "Name full-splice_match", etc. |
+| `--trix` | True | Explicitly enable Trix index generation (default behavior; requires `ixIxx` in PATH) |
+| `--no-trix` | False | Disable Trix index generation (skip creating `trix.ix`/`trix.ixx`) |
 
 ### Genome Options
 
