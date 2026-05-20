@@ -1,4 +1,4 @@
-# Working with non-reference
+# Working with non-reference genomes
 
 Use SQANTI-browser with non-model organisms using `.2bit` genome files.
 
