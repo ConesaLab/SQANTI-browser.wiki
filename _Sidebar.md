@@ -13,6 +13,6 @@
 [Trix Search Syntax](trix_search)  
 [Isoform Ordering](isoform_ordering)  
 [Custom Coloring](custom_palette)  
-[Working with non-reference genomes](non-reference-genomes)  
+[Working with non-reference genomes](non-reference genomes)  
 [SQANTI-reads Integration](sqanti_reads_integration)  
 [Troubleshooting](troubleshooting)
