@@ -307,7 +307,7 @@ python -m sqanti_browser \
 - **[Quick Reference](quick_reference)** - One-page cheat sheet
 - **[Command Line Reference](command_line_reference)** - All options explained
 - **[Hosting Guide](hosting)** - Upload your hub
-- **[Custom Genomes](custom_genomes)** - Working with .2bit files
+- **[Non-reference Genomes](non_reference_genomes)** - Working with .2bit files
 - **[SQANTI-reads Integration](sqanti_reads_integration)** - Multi-sample experiments
 
 ---
