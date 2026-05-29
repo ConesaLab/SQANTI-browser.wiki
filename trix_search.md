@@ -8,6 +8,8 @@ Powerful text-based search in the UCSC Genome Browser search box.
 
 Type search terms into the UCSC search box (top of page) to find transcripts.
 
+<img width="574" height="56" alt="image" src="https://github.com/user-attachments/assets/0920479a-32ea-4d33-9d38-7f12f7806e7e" />
+
 ---
 
 ## Basic Search
@@ -107,8 +109,13 @@ structural_category_novel_in_catalog within_CAGE_peak_True
 The interactive HTML tables include a **"Generate Trix String"** button:
 
 1. **Filter-based:** Set filters → Click "Generate Trix String"
+<img width="763" height="304" alt="image" src="https://github.com/user-attachments/assets/31118d14-8076-4988-b280-c1bfb98157aa" />
+
 2. **Row-based:** Click isoform row (turns blue) → Click "Generate Trix String"
+
 3. **Copy** generated string → **Paste** into UCSC search box
+<img width="333" height="158" alt="image" src="https://github.com/user-attachments/assets/41087d43-b4cf-4aa0-9bab-0701b23be9e7" />
+
 
 ---
 
