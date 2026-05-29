@@ -2,4 +2,4 @@ Because these hubs are hosted as standard web-accessible resources, complete bro
 
 <img width="511" height="697" alt="image" src="https://github.com/user-attachments/assets/36ce7765-245a-4bcc-823d-a97f1bdb7553" />
 
-**Figure: a** Selection of My Sessions in the UCSC Genome Browser. **b** My sessions functionality allows saving the current browser view, data and configuration into a shareable session. **c** A link to share session is generated and available to copy and share with collaborators. **d** Visualization of the shared session by opening the shared link in a navigator allows for identification of a highlighted region of interest for collaborative curation. 
+> **Figure: a** Selection of My Sessions in the UCSC Genome Browser. **b** My sessions functionality allows saving the current browser view, data and configuration into a shareable session. **c** A link to share session is generated and available to copy and share with collaborators. **d** Visualization of the shared session by opening the shared link in a navigator allows for identification of a highlighted region of interest for collaborative curation. 
