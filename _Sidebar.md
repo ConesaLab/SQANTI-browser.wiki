@@ -14,5 +14,6 @@
 [Isoform Ordering](isoform_ordering)  
 [Custom Coloring](custom_palette)  
 [Working with non-reference genomes](non_reference_genomes)  
+[Creating subset sessions](creating_subset_sessions)  
 [SQANTI-reads Integration](sqanti_reads_integration)  
 [Troubleshooting](troubleshooting)
