@@ -58,6 +58,7 @@ Done! Your tracks are now in UCSC. 🎉
 - [Isoform Ordering](isoform_ordering)
 
 **Advanced:**
+- [Creating subset sessions](creating_subset_sessions)
 - [Working with non-reference Genomes](non_reference_genomes)
 - [SQANTI-reads Integration](sqanti_reads_integration)
 - [Defining Custom Colors](custom_palette)
