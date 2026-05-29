@@ -59,6 +59,7 @@ Done! Your tracks are now in UCSC. 🎉
 
 **Advanced:**
 - [Creating subset sessions](creating_subset_sessions)
+- [Sharing sessions with collaborators](sharing_sessions)
 - [Working with non-reference Genomes](non_reference_genomes)
 - [SQANTI-reads Integration](sqanti_reads_integration)
 - [Defining Custom Colors](custom_palette)
