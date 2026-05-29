@@ -2,8 +2,8 @@
 
 Welcome to SQANTI-browser! This tool converts SQANTI3 outputs into interactive UCSC Genome Browser track hubs.
 
-Paniagua A, Blanco-Gómez C, Colomer Fernández A, Diekhans M, Conesa A, Monzó C. SQANTI-browser: visualization and curation of SQANTI3-classified long-read transcriptomes within the UCSC Genome Browser. bioRxiv (2026). https://doi.org/10.64898/2026.05.25.727625
-https://www.biorxiv.org/content/10.64898/2026.05.25.727625v1
+Paniagua A, Blanco-Gómez C, Colomer Fernández A, Diekhans M, Conesa A, Monzó C. **SQANTI-browser: visualization and curation of SQANTI3-classified long-read transcriptomes within the UCSC Genome Browser**. bioRxiv (2026). [DOI: 10.64898/2026.05.25.727625](https://doi.org/10.64898/2026.05.25.727625)  
+[Link to preprint](https://www.biorxiv.org/content/10.64898/2026.05.25.727625v1)
 
 ---
 
