@@ -2,6 +2,12 @@
 
 ---
 
+## Reference
+
+### Q: How do I cite SQANTI-browser?
+
+Paniagua A, Blanco-Gómez C, Colomer Fernández A, Diekhans M, Conesa A, Monzó C. SQANTI-browser: visualization and curation of SQANTI3-classified long-read transcriptomes within the UCSC Genome Browser. bioRxiv (2026). [DOI: 10.64898/2026.05.25.727625](https://doi.org/10.64898/2026.05.25.727625) 
+
 ## 📦 Installation & Setup
 
 ### Q: How do I install all required tools at once?
@@ -197,7 +203,7 @@ See [Trix Search](trix_search) for more examples.
 
 ---
 
-## 🧬 Custom Genomes
+## 🧬 Non-reference Genomes
 
 ### Q: Can I use SQANTI-browser with a non-model organism?
 
