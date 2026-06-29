@@ -30,6 +30,7 @@ Main tool for converting SQANTI3 outputs to UCSC track hubs.
 | `--hub-name` | (none) | Display name for this hub and prefix for all track labels. Use when loading multiple hubs to compare (e.g. SQANTI-reads samples). Tracks appear as "Name SQANTI3 Transcripts", "Name full-splice_match", etc. |
 | `--trix` | True | Explicitly enable Trix index generation (default behavior; requires `ixIxx` in PATH) |
 | `--no-trix` | False | Disable Trix index generation (skip creating `trix.ix`/`trix.ixx`) |
+| `--my-palette` | False | Change structural category colors. [Extended information](https://github.com/ConesaLab/SQANTI-browser/wiki/custom_palette) |
 
 ### Genome Options
 
