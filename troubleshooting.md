@@ -222,10 +222,10 @@ python -m sqanti_browser ... --keep-temp
 ### Check Versions
 
 ```bash
-# Python version (need 3.7+)
+# Python version (need 3.8+)
 python --version
 
-# pandas version (need 1.0+)
+# pandas version (need 1.3+)
 python -c "import pandas; print(pandas.__version__)"
 
 # UCSC tools
