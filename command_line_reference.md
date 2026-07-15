@@ -71,7 +71,7 @@ Control how isoforms are ordered within each genomic position:
 
 | Option | Sorts By | Order |
 |--------|----------|-------|
-| `none` | No sorting (default) | Arbitrary |
+| `none` | basic (default) | Arbitrary |
 | `FL` | Full-length read count | Most first |
 | `iso_exp` | Short read expression for this isoform | Highest first |
 | `length` | Transcript length | Longest first |
