@@ -89,7 +89,7 @@ output_directory/
 | `{genome}/{genome}_cage_peaks_track.html` | Documentation for CAGE peaks track (if used) |
 | `{genome}/{genome}_polya_peaks_track.html` | Documentation for PolyA peaks track (if used) |
 | `{genome}/{genome}_reference_track.html` | Documentation for reference annotation track (if used) |
-| `{genome}/{genome}_description.html` | Description page for user-defined genome (only if --twobit used) |
+| `{genome}/{genome}_genome.html` | Description page for user-defined genome (only if --twobit used) |
 
 ### HTML Reports (with --tables)
 
