@@ -63,7 +63,9 @@ Done! Your tracks are now in UCSC. 🎉
 - [Working with non-reference Genomes](non_reference_genomes)
 - [SQANTI-reads Integration](sqanti_reads_integration)
 - [Defining Custom Colors](custom_palette)
-
+  
+**AI Skills**  
+- [Installing and using SQANTI-browser's Claude Skill](claude_skill)
 ---
 
 <img width="1352" height="715" alt="image" src="https://github.com/user-attachments/assets/c1364f0b-d3f6-49db-b61b-c74d71fe8037" />
