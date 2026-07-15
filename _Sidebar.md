@@ -18,4 +18,4 @@
 [Creating subset sessions](creating_subset_sessions)  
 [SQANTI-reads Integration](sqanti_reads_integration)  
 [Troubleshooting](troubleshooting)  
-[Claude Skill](Claude-skill)
+[Claude Skill](claude_skill)
