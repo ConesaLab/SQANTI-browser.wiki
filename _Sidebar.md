@@ -17,4 +17,5 @@
 [Sharing sessions](sharing_sessions)  
 [Creating subset sessions](creating_subset_sessions)  
 [SQANTI-reads Integration](sqanti_reads_integration)  
-[Troubleshooting](troubleshooting)
+[Troubleshooting](troubleshooting)  
+[Claude Skill](Claude-skill)
