@@ -71,7 +71,8 @@ Control how isoforms are ordered within each genomic position:
 
 | Option | Sorts By | Order |
 |--------|----------|-------|
-| `none` | basic (default) | Arbitrary |
+| `basic` | Genomic position; pipeline order for ties (**default**) | - |
+| `none` | Genomic position; GTF file order for ties | Matches direct GTF upload to UCSC |
 | `FL` | Full-length read count | Most first |
 | `iso_exp` | Short read expression for this isoform | Highest first |
 | `length` | Transcript length | Longest first |
